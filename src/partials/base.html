@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<meta name="theme-color" content="#14213a">
+<link rel="icon" href="src/img/favicon.svg" type="image/svg+xml">
+
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_CA">
+<meta property="og:image" content="src/img/hero-salon.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="src/css/base.css">
+<link rel="stylesheet" href="src/css/site.css">
+</head>
+<body class="{{BODYCLASS}}">
+<a class="skip" href="#main" data-fr="Aller au contenu" data-en="Skip to content"></a>
+
+{{HEADER}}
+
+<main id="main">
+{{BODY}}
+</main>
+
+{{FOOTER}}
+
+<script src="src/js/intro.js"></script>
+<script src="src/js/app.js"></script>
+{{SCRIPTS}}
+</body>
+</html>

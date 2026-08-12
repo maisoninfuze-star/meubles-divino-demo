@@ -1,0 +1,664 @@
+[
+  {
+    "slug": "mousse-5",
+    "name_fr": "Matelas mousse 5 pouces",
+    "name_en": "5-inch Foam Mattress",
+    "firmness": "Ferme",
+    "height_in": 5,
+    "kind": "Mousse",
+    "description_fr": "Simple, pratique et polyvalent, le matelas en mousse de 5 pouces est conçu pour offrir un confort ferme et fiable pour une large gamme d'utilisations. Que ce soit pour dormir au quotidien, dans une chambre d'amis ou pour des installations supplémentaires, sa mousse canadienne haute densité offre un excellent soutien dorsal et un contrôle des mouvements dans un profil épuré. ✔️ Retrait gratuit disponible en magasin Fonctionnalité Description Support Core Mousse haute densité de 5 pouces – sensation ferme avec faible transfert de mouvement Versatilité Idéal pour un usage quotidien, les chambres d'amis, les lits compacts et les espaces polyvalents Option de ramassage Ramassage gratuit en magasin disponible à notre succursale de Montréal Fabriqué en Canada 🍁 Tailles disponibles Simple : 75\" L x 39\" l Double : 75\" L x 54\" l Queen : 80\" L x 60\" l Hauteur du matelas Environ 13 cm (5 po)",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/ChatGPT_Image_Mar_24_2026_05_22_15_PM.png",
+    "live_handles": [
+      "5-foam-mattress-firm-compact-single-size",
+      "5-foam-double-mattress-firm-practical-versatile-montreal",
+      "5-foam-queen-mattress-firm-practical-versatile-montreal"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 100.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 150.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 150.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "orthoflex",
+    "name_fr": "Orthoflex",
+    "name_en": "Orthoflex",
+    "firmness": "Ferme",
+    "height_in": 6,
+    "kind": "Ressorts",
+    "description_fr": "Le matelas à ressorts Orthotop combine le soutien réactif des ressorts à une couche de mousse moelleuse pour un confort équilibré et une grande durabilité. Ses bords renforcés assurent une stabilité optimale et préviennent l'affaissement, ce qui le rend idéal pour les couples ou les personnes utilisant toute la surface du matelas. La couche supérieure en mousse offre un moelleux délicat tandis que le noyau à ressorts garantit un soutien fiable pour un bon alignement de la colonne vertébrale. Parfait pour les personnes dormant sur le côté, sur le dos ou sur le ventre et recherchant un matelas traditionnel doté de caractéristiques de confort modernes.",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/Screenshot_2025-10-06_164940.png",
+    "live_handles": [
+      "orthotop-spring-mattress-double-copy",
+      "orthotop-spring-mattress-double",
+      "orthotop-spring-mattress"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 175.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 210.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 245.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "bambou-9",
+    "name_fr": "Matelas bambou 9 pouces",
+    "name_en": "9-inch Bamboo Foam Mattress",
+    "firmness": "Moyen-ferme",
+    "height_in": 9,
+    "kind": "Mousse",
+    "description_fr": "Conçu pour un alignement optimal de la colonne vertébrale et un confort respirant, le matelas en mousse de bambou de 9 pouces offre un soutien moyennement ferme et des matériaux respectueux de l'environnement. Sa conception polyvalente en fait un excellent choix pour une utilisation quotidienne dans n'importe quelle chambre, offrant un confort équilibré à un large éventail de dormeurs. ✔️ Retrait gratuit disponible en magasin Fonctionnalité Description Couverture supérieure Tissu en bambou respirant – doux et frais au toucher Support de base Mousse bio haute résilience – alignée sur la colonne vertébrale, soutien moyennement ferme Idéal pour Chambres principales, chambres d'amis et espaces de couchage polyvalents Type de matelas Double face – réversible pour une durée de vie prolongée Certification Certifié CertiPUR-US® – non toxique et écologique Tailles disponibles Simple : 75\" L x 39\" l Double : 75\" L x 54\" l Queen : 80\" L x 60\" l Hauteur du matelas Environ 23 cm (9 po)",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/9_-spine-support-bamboo-foam-mattress-matela-colchon.png",
+    "live_handles": [
+      "9-bamboo-foam-single-mattress-spine-friendly-support",
+      "9-bamboo-foam-double-mattress-spine-friendly-support",
+      "9-bamboo-foam-queen-mattress-spine-friendly-support"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 199.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 250.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 295.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "confort-prestige",
+    "name_fr": "Confort Prestige",
+    "name_en": "Prestige Comfort",
+    "firmness": "Moyen",
+    "height_in": 8,
+    "kind": "Ressorts",
+    "description_fr": "Découvrez l'alliance parfaite du confort et du soutien avec le matelas Comfortable Sleep . Conçu pour des nuits paisibles, ce matelas est doté d'un surmatelas matelassé moelleux, d'un tissu extensible respirant et de couches de mousse tendre qui épousent les contours de votre corps pour un confort optimal. Le surmatelas en mousse bio de fermeté moyenne de 1,5 pouce aide à soulager les points de pression, tandis que le système de ressorts continus à 3 zones assure une durabilité à long terme et un soutien ciblé là où c'est le plus important. Fonctionnalité Description Topper Mousse bio de 3,8 cm (1,5 po) – excellent soulagement de la pression pour le dos et les articulations Système de support Serpentin continu à 3 zones – double trempe pour une durabilité à long terme Niveau de confort Fermeté moyenne – idéal pour toutes les positions de sommeil Certification Certifié CertiPUR-US® – mousse sûre à faibles émissions Tailles disponibles Simple : 75 po L x 39 po l Lit double : 75 po L x 54 po l Queen : 203 cm L x 152 cm l King : 203 cm (L) x 193 cm (l) Hauteur du matelas Environ 9,5 pouces",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/ChatGPT_Image_Mar_26_2026_06_28_52_PM.png",
+    "live_handles": [
+      "comfortable-sleep-single-mattress-medium-firm",
+      "comfortable-sleep-double-mattress-medium-firm",
+      "comfortable-sleep-queen-mattress-medium-firm",
+      "comfortable-sleep-king-mattress-medium-firm"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 195.0,
+        "compare_at": 220.0
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 249.0,
+        "compare_at": 290.0
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 299.0,
+        "compare_at": 350.0
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 459.0,
+        "compare_at": 580.0
+      }
+    ]
+  },
+  {
+    "slug": "aura-sommeil",
+    "name_fr": "AuraSommeil",
+    "name_en": "AuraSleep",
+    "firmness": "Moyen",
+    "height_in": 8,
+    "kind": "Mousse",
+    "description_fr": "Matelas AuraSleep avec un surmatelas moelleux de type \"euro top\", un système de ressorts ensachés à 7 zones et un soutien ferme des bords. Doté de mousse certifiée CertiPUR-US® et d'un design pratique de matelas-en-boîte. Disponible en plusieurs tailles. Caractéristique Description Couche supérieure Surmatelas de type \"euro top\" matelassé avec des fibres de polyester et de la mousse Couche confort 1\" de mousse biologique + feutre de coton traité thermiquement Système de soutien Ressorts ensachés à 7 zones avec soutien ferme des bords Conception Matelas-en-boîte pour une livraison et une installation faciles Certification Mousse certifiée CertiPUR-US® Tailles disponibles Lit simple : 75\" L × 39\" L Lit double : 75\" L × 54\" L Grand lit (Queen) : 80\" L × 60\" L Très grand lit (King) : 80\" L × 76\" L Hauteur du matelas Environ 10 po (25,5 cm)",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/easy-go-mattress-matela.colchon.png",
+    "live_handles": [
+      "easy-go-single-mattress-pocket-coil-support",
+      "easy-go-double-mattress-pocket-coil-support-montreal",
+      "easy-go-queen-mattress-pocket-coil-support-montreal",
+      "easy-go-king-mattress-pocket-coil-support-montreal"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 279.0,
+        "compare_at": 320.0
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 349.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 399.0,
+        "compare_at": 500.0
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 599.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "carecore",
+    "name_fr": "CareCore",
+    "name_en": "CareCore",
+    "firmness": "Moyen",
+    "height_in": 10,
+    "kind": "Hybride",
+    "description_fr": "Ce matelas est conçu pour offrir une combinaison équilibrée de confort, de soutien et de durabilité . Doté d'un surmatelas Euro Top moelleux et d'un système de ressorts continus fiable, il assure un soutien constant et des performances durables pour une utilisation quotidienne. CARACTÉRISTIQUES DESCRIPTION Hauteur du matelas Environ 12\" Niveau de confort Mi-ferme Surmatelas Mousse ferme de 2\" d'épaisseur Système de soutien Ressorts continus avec soutien des bords Tailles disponibles Simple : 75\" L x 39\" l Double : 75\" L x 54\" l Grand (Queen) : 80\" L x 60\" l Très grand (King) : 80\" L x 76\" l",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/Screenshot_2026-04-23_163023.png",
+    "live_handles": [
+      "care-plus-single-mattress-medium-firm",
+      "care-plus-double-mattress-medium-firm",
+      "spinal-rest-copy-copy-copy",
+      "care-plus-king-mattress-medium-firm"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 240.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 299.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 349.0,
+        "compare_at": null
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 550.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "repos-cloud",
+    "name_fr": "Repos Cloud",
+    "name_en": "Cloud Rest",
+    "firmness": "Moelleux",
+    "height_in": 10,
+    "kind": "Mousse mémoire",
+    "description_fr": "Le matelas CloudRest est doté d'un surmatelas de 7,6 cm et d'une base en mousse mi-souple. Sa couche supérieure matelassée ajoute un rembourrage supplémentaire et une finition de surface lisse.",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/cozy-cloud-matelas-mattress-colchon-affordable-alora.png",
+    "live_handles": [
+      "cozy-cloud-copy",
+      "cozy-cloud-mattress-double",
+      "cozy-cloud-copy-copy-copy",
+      "cozy-cloud-mattress-king"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 325.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 355.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 399.0,
+        "compare_at": null
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 599.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "nova-sommeil",
+    "name_fr": "NovaSommeil",
+    "name_en": "NovaSleep",
+    "firmness": "Moyen-moelleux",
+    "height_in": 11,
+    "kind": "Mousse mémoire",
+    "description_fr": "Notre matelas Memory+ est fabriqué avec une mousse à mémoire de forme gel de pointe pour un confort optimal. Associé à une base en mousse moyenne et à une couche supérieure matelassée, ce matelas est à la fois luxueux et confortable. Il constitue un excellent choix pour diverses positions de sommeil.",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/memory-plus-matelas-mattress-colchon-affordable-alora.png",
+    "live_handles": [
+      "memory-copy",
+      "memory-copy-copy",
+      "memory-copy-copy-copy",
+      "memory-copy-copy-copy-copy"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 390.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 520.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 599.0,
+        "compare_at": null
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 749.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "spine-align",
+    "name_fr": "SpineAlign",
+    "name_en": "SpineAlign",
+    "firmness": "Ferme",
+    "height_in": 11,
+    "kind": "Hybride",
+    "description_fr": "Confort et soutien combinés : le matelas Spinal Rest est spécialement conçu pour les personnes souffrant de lombalgies. Il est doté d'une base en mousse haute densité mi-ferme associée à un surmatelas moelleux de 5 cm, offrant une base stable pour un meilleur alignement de la colonne vertébrale. La couche supérieure souple épouse délicatement la forme du corps, favorisant une répartition uniforme du poids et soulageant la pression sur les zones sensibles.",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/spinal-rest-matelas-mattress-colchon-affordable-alora.png",
+    "live_handles": [
+      "spinal-rest-copy",
+      "spinal-rest-copy-copy",
+      "spinal-rest-copy-copy-copy-copy"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 390.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 420.0,
+        "compare_at": null
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 790.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "reve-aise",
+    "name_fr": "RêveAisé",
+    "name_en": "EasyDream",
+    "firmness": "Moyen",
+    "height_in": 12,
+    "kind": "Hybride",
+    "description_fr": "Découvrez un confort douillet avec le matelas Dreampedic, matelassé avec soin de fibres de polyester luxueuses pour une douceur optimale. Son système de ressorts ensachés individuellement offre un soutien ciblé et minimise le transfert de mouvement, garantissant un sommeil réparateur. Son âme en mousse bio haute résilience prévient l'affaissement et offre un soutien durable, favorisant un sommeil réparateur et durable, nuit après nuit.",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/Screenshot_2026-04-23_121558.png",
+    "live_handles": [
+      "dream-mattress-single",
+      "dream-mattress-double",
+      "dream-mattress-queen",
+      "dream-mattress-king"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 399.0,
+        "compare_at": 668.0
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 499.0,
+        "compare_at": 668.0
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 580.0,
+        "compare_at": 700.0
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 650.0,
+        "compare_at": 950.0
+      }
+    ]
+  },
+  {
+    "slug": "platinum-sommeil",
+    "name_fr": "PlatinumSommeil",
+    "name_en": "PlatinumSleep",
+    "firmness": "Moyen-ferme",
+    "height_in": 12,
+    "kind": "Hybride",
+    "description_fr": "Matelas PlatinumSleep avec surmatelas de luxe et système de soutien à micro-ressorts ensachés. Comprend une zone lombaire renforcée et une conception hypoallergénique. Disponible en plusieurs tailles. Caractéristique Description Couche supérieure Surmatelas de luxe avec surface moelleuse Système de soutien Micro-ressorts ensachés avec zone lombaire renforcée Matériaux Conception hypoallergénique et respectueuse de l'environnement Certification Mousse certifiée CertiPUR-US® Tailles disponibles Simple: 75 po L × 39 po l Double: 75 po L × 54 po l Grand (Queen): 80 po L × 60 po l Très Grand (King): 80 po L × 76 po l Hauteur du matelas Environ 11 po (28 cm)",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/P2.png",
+    "live_handles": [
+      "platinum-series-single-mattress-nano-pocket-coil-support",
+      "platinum-series-double-mattress-nano-pocket-coil-support-montreal",
+      "platinum-series-queen-mattress-nano-pocket-coil-support-montreal",
+      "platinum-series-king-mattress-nano-pocket-coil-support-montreal"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 549.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 599.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 749.0,
+        "compare_at": null
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 949.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "lumina-deluxe",
+    "name_fr": "Lumina Deluxe",
+    "name_en": "Lumina Deluxe",
+    "firmness": "Moelleux",
+    "height_in": 13,
+    "kind": "Euro-Top",
+    "description_fr": "Matelas Lumina Deluxe avec housse en tissu Tencel de qualité supérieure, mousse à mémoire de forme biosourcée et système de ressorts ensachés. Fabriqué avec des matériaux durables et un soutien des bords renforcé. Disponible en plusieurs tailles. Caractéristique Description Couche supérieure Housse en tissu Tencel de qualité supérieure Couches confort Mousse à mémoire de forme biosourcée, dacron de laine, mousse souple haute densité et feutre de coton Système de soutien Système de ressorts ensachés avec enveloppe en mousse complète pour une durabilité et une stabilité des bords accrues Conception écologique Fabriqué avec du tissu recyclé à partir des océans Certification Certifié CertiPUR-US® Tailles disponibles Simple : 190,5 cm L × 99 cm l Double : 190,5 cm L × 137 cm l Grand (Queen) : 203 cm L × 152 cm l Très grand (King) : 203 cm L × 193 cm l Hauteur du matelas Env. 28 cm (11 po)",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/hudson-mattress-matela.colchon.png",
+    "live_handles": [
+      "hudson-deluxe-queen-mattress-tencel-memory-foam",
+      "hudson-deluxe-double-mattress-tencel-memory-foam-montreal",
+      "hudson-deluxe-queen-mattress-tencel-memory-foam-montreal",
+      "hudson-deluxe-king-mattress-tencel-memory-foam-montreal"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 599.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 649.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 799.0,
+        "compare_at": null
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 999.0,
+        "compare_at": null
+      }
+    ]
+  },
+  {
+    "slug": "soutien-ferme",
+    "name_fr": "Soutien Ferme",
+    "name_en": "Firm Support",
+    "firmness": "Extra-ferme",
+    "height_in": 10,
+    "kind": "Ressorts ensachés",
+    "description_fr": "Le matelas de soutien ferme est un modèle polyvalent à double face offrant deux options de fermeté en un. Un côté comporte un surmatelas matelassé avec un garnissage doux sur une couche de mousse de transition pour un amorti supplémentaire. Le côté opposé offre une surface ferme et lisse pour une sensation de soutien accrue. Un noyau en mousse extra-dure assure durabilité et structure longue durée.",
+    "image": "https://cdn.shopify.com/s/files/1/0661/8002/2360/files/ChatGPT_Image_Mar_25_2026_06_27_55_PM.png",
+    "live_handles": [
+      "brick-copy",
+      "brick-copy-copy",
+      "brick-copy-copy-copy",
+      "brick-copy-copy-copy-copy"
+    ],
+    "sizes": [
+      {
+        "key": "simple",
+        "label_fr": "Simple 39\"",
+        "label_en": "Twin 39\"",
+        "w": 39,
+        "l": 75,
+        "price": 750.0,
+        "compare_at": null
+      },
+      {
+        "key": "double",
+        "label_fr": "Double 54\"",
+        "label_en": "Double 54\"",
+        "w": 54,
+        "l": 75,
+        "price": 800.0,
+        "compare_at": null
+      },
+      {
+        "key": "queen",
+        "label_fr": "Queen 60\"",
+        "label_en": "Queen 60\"",
+        "w": 60,
+        "l": 80,
+        "price": 900.0,
+        "compare_at": null
+      },
+      {
+        "key": "king",
+        "label_fr": "King 78\"",
+        "label_en": "King 78\"",
+        "w": 78,
+        "l": 80,
+        "price": 1300.0,
+        "compare_at": null
+      }
+    ]
+  }
+]

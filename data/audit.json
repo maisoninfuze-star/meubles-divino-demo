@@ -1,0 +1,19 @@
+{
+  "live_listings": 48,
+  "distinct": 13,
+  "removed": 35,
+  "size_conflicts": [
+    {
+      "handle": "orthotop-spring-mattress-double-copy",
+      "url_says": "double",
+      "filed_as": "simple",
+      "title": "Orthoflex"
+    },
+    {
+      "handle": "hudson-deluxe-queen-mattress-tencel-memory-foam",
+      "url_says": "queen",
+      "filed_as": "simple",
+      "title": "Lumina Deluxe"
+    }
+  ]
+}

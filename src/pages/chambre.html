@@ -1,0 +1,140 @@
+<!--
+title: Ensemble de chambre Ember Queen — 6 pièces | Meuble Divino
+desc:  L'ensemble de chambre Ember en format Queen : lit capitonné, commode, miroir, deux tables de nuit. Complétez avec le matelas et le sommier, livraison sur l'île de Montréal.
+nav:   chambre
+js:    src/js/catalog.js, src/js/chambre.js
+-->
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane">
+    <a href="index.html" data-fr="Accueil" data-en="Home"></a>
+    <span>/</span><a href="index.html#rooms" data-fr="Chambre" data-en="Bedroom"></a>
+    <span>/</span><span>Ember</span>
+  </nav>
+</div>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="pdp">
+      <div class="gallery">
+        <div class="media media--43 media--film gallery__main">
+          <img src="src/img/hero-chambre-poster.jpg" alt="" aria-hidden="true">
+          <video data-autoplay muted loop playsinline preload="none"
+                 poster="src/img/hero-chambre-poster.jpg"
+                 aria-label="Ensemble de chambre Ember queen complet, lumière du matin">
+            <source src="src/video/hero-chambre.webm" type="video/webm">
+            <source src="src/video/hero-chambre.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="gallery__thumbs">
+          <button type="button" class="is-on">
+            <img src="src/img/ember-room.jpg" alt="Ensemble complet"></button>
+          <button type="button">
+            <img src="src/img/ember-detail.jpg" alt="Détail de la table de nuit"></button>
+          <button type="button">
+            <img src="src/img/room-chambre.jpg" alt="Chambre en situation"></button>
+          <button type="button">
+            <img src="src/img/room-matelas.jpg" alt="Literie"></button>
+        </div>
+      </div>
+
+      <div class="pdp__info">
+        <p class="pdp__eyebrow" data-fr="Ensemble de chambre · Queen"
+           data-en="Bedroom set · Queen"></p>
+        <h1 class="pdp__title" data-fr="Ember" data-en="Ember"></h1>
+        <p class="pdp__sub"
+           data-fr="6 pièces · lit capitonné, commode, miroir, chiffonnier, 2 tables de nuit"
+           data-en="6 pieces · tufted bed, dresser, mirror, chest, 2 nightstands"></p>
+
+        <p class="pdp__price">4 249 $</p>
+        <p class="pdp__fin"
+           data-fr="ou 355 $ par mois sur 12 mois" data-en="or $355 a month over 12 months"></p>
+
+        <p class="lead" style="font-size:var(--t-small);margin-top:1.5rem"
+           data-fr="Le lit est vendu sans matelas ni sommier — c’est la norme du secteur, et c’est aussi la première mauvaise surprise à la livraison. Ajoutez-les ici et vous recevez la chambre finie le même jour."
+           data-en="The bed comes without mattress or box spring — that’s the industry norm, and it’s also the first unpleasant surprise on delivery day. Add them here and the room arrives finished, in one trip."></p>
+
+        <div class="delivery" data-delivery>
+          <div class="delivery__head">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 8h11v8H3z"/><path d="M14 11h4l3 3v2h-7z"/>
+              <circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>
+            </svg>
+            <h4 data-fr="Quand puis-je l’avoir ?" data-en="When can I have it?"></h4>
+          </div>
+          <form class="delivery__form">
+            <label class="sr-only" for="pc-ch" data-fr="Code postal" data-en="Postal code">Code postal</label>
+            <input id="pc-ch" type="text" maxlength="7" autocomplete="postal-code"
+                   data-fr-ph="H3L 2C2" data-en-ph="H3L 2C2">
+            <button class="btn" type="submit" data-fr="Vérifier" data-en="Check"></button>
+          </form>
+          <p class="delivery__out" data-delivery-out></p>
+          <p class="delivery__note"
+             data-fr="Montage inclus. On monte les meubles dans la chambre, pas dans l’entrée."
+             data-en="Assembly included. We set it up in the bedroom, not in the hallway."></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------- room builder -->
+<section class="section band">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow" data-fr="Compléter la chambre" data-en="Complete the room"></span>
+      <h2 data-fr="Une chambre, une livraison" data-en="One bedroom, one delivery"></h2>
+      <p class="lead" style="margin-top:1rem"
+         data-fr="Cochez ce qu’il vous faut. Le total et le paiement mensuel suivent."
+         data-en="Tick what you need. The total and the monthly payment follow."></p>
+    </div>
+
+    <div class="builder">
+      <div>
+        <h3 style="font-size:1.05rem;font-family:var(--sans);font-weight:600;margin-bottom:.9rem"
+            data-fr="L’ensemble" data-en="The set"></h3>
+        <div id="base"></div>
+
+        <h3 style="font-size:1.05rem;font-family:var(--sans);font-weight:600;margin:2rem 0 .9rem"
+            data-fr="Le matelas" data-en="The mattress"></h3>
+        <div id="mattresses"></div>
+
+        <h3 style="font-size:1.05rem;font-family:var(--sans);font-weight:600;margin:2rem 0 .9rem"
+            data-fr="Le sommier" data-en="The box spring"></h3>
+        <div id="bases"></div>
+      </div>
+
+      <aside class="total">
+        <h3 style="font-size:1.05rem;font-family:var(--sans);font-weight:600;margin-bottom:1rem"
+            data-fr="Votre chambre" data-en="Your bedroom"></h3>
+        <div id="lines"></div>
+        <div class="total__row total__row--sum">
+          <span data-fr="Total" data-en="Total"></span>
+          <span id="sum" class="tnum"></span>
+        </div>
+        <p id="mo" style="font-size:var(--t-small);color:var(--muted);text-align:right;margin-top:.3rem"></p>
+        <p id="free" class="total__save" style="font-size:var(--t-small);margin-top:.9rem"></p>
+        <button class="btn btn--block" id="addall" style="margin-top:1.25rem"
+                data-fr="Ajouter la chambre au panier" data-en="Add the room to the bag"></button>
+        <p style="font-size:var(--t-micro);color:var(--muted);margin-top:.9rem"
+           data-fr="Paiement mensuel à titre indicatif, sur 12 versements égaux."
+           data-en="Monthly figure is illustrative, over 12 equal instalments."></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------- detail -->
+<section class="split split--rev">
+  <div class="media" style="aspect-ratio:1/1">
+    <img src="src/img/ember-detail.jpg" width="1024" height="1024" loading="lazy"
+         alt="Détail d’une table de nuit en noyer avec poignée en laiton">
+  </div>
+  <div class="split__text">
+    <span class="eyebrow" data-fr="Le détail" data-en="The detail"></span>
+    <h2 data-fr="Six pièces, un seul fini" data-en="Six pieces, one finish"></h2>
+    <p class="lead" style="margin-top:1.25rem"
+       data-fr="C’est l’intérêt d’acheter la chambre d’un coup plutôt que pièce par pièce sur trois sites : les bois s’accordent, les poignées s’accordent, et rien n’arrive avec six semaines de retard sur le reste."
+       data-en="This is the point of buying the room at once rather than piece by piece across three sites: the woods match, the pulls match, and nothing turns up six weeks after everything else."></p>
+  </div>
+</section>

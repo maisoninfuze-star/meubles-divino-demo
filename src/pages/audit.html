@@ -1,0 +1,194 @@
+<!--
+title: Ce que la boutique actuelle coûte — Meuble Divino
+desc:  Audit chiffré de meubledivino.ca, à partir des données réelles de la boutique.
+nav:
+bodyclass: audit
+js:    src/js/catalog.js, src/js/audit.js
+-->
+
+<section class="section--tight">
+  <div class="wrap">
+    <div style="max-width:42rem">
+      <span class="eyebrow" data-fr="Audit · août 2026" data-en="Audit · August 2026"></span>
+      <h1 data-fr="Ce que la boutique actuelle vous coûte"
+          data-en="What the current store is costing you"></h1>
+      <p class="lead" style="margin-top:1.1rem"
+         data-fr="Tous les chiffres ci-dessous sont tirés des données publiques de meubledivino.ca — le fichier produits de la boutique, lu le 11 août 2026. Rien n’est estimé."
+         data-en="Every figure below comes from meubledivino.ca’s own public product feed, read on 11 August 2026. Nothing here is estimated."></p>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------- big numbers -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="grid g-4" data-stagger>
+      <div class="stat reveal">
+        <p class="stat__n">48 → 13</p>
+        <p class="stat__l" data-fr="fiches matelas pour 13 matelas réels"
+           data-en="mattress listings for 13 actual mattresses"></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__n">55</p>
+        <p class="stat__l" data-fr="fiches en double dans tout le catalogue"
+           data-en="duplicate listings across the whole catalogue"></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__n">228<span>/305</span></p>
+        <p class="stat__l" data-fr="produits sans aucune variante"
+           data-en="products with no variants at all"></p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__n">27</p>
+        <p class="stat__l" data-fr="pages de collection sans une ligne de texte"
+           data-en="collection pages with no copy at all"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- one -->
+<section class="section band">
+  <div class="wrap">
+    <span class="eyebrow" data-fr="Problème 1" data-en="Problem 1"></span>
+    <h2 data-fr="Un matelas est vendu comme quatre produits"
+        data-en="One mattress is sold as four products"></h2>
+    <p class="lead" style="margin-top:1rem;max-width:46rem"
+       data-fr="Sur la boutique, un format n’est pas une option — c’est un produit distinct. Le client voit quatre tuiles identiques à quatre prix et doit deviner laquelle est la sienne. Google, lui, voit quatre pages qui se font concurrence pour la même recherche."
+       data-en="On the store a size isn’t an option — it’s a separate product. The customer sees four identical tiles at four prices and has to guess which is theirs. Google sees four pages competing against each other for the same search."></p>
+
+    <div class="tablewrap" style="margin-top:2.5rem">
+      <table class="ctable">
+        <thead>
+          <tr>
+            <th data-fr="Matelas" data-en="Mattress"></th>
+            <th data-fr="Fiches en ligne aujourd’hui" data-en="Live listings today"></th>
+            <th data-fr="Adresses réelles" data-en="Actual URLs"></th>
+          </tr>
+        </thead>
+        <tbody id="dupes"></tbody>
+      </table>
+    </div>
+
+    <p class="note" style="margin-top:2rem;max-width:46rem"
+       data-fr="Les adresses parlent d’elles-mêmes : <code>spinal-rest-copy-copy-copy</code>, <code>memory-copy-copy-copy-copy</code>, <code>brick-copy-copy-copy-copy</code>. Le catalogue matelas a été construit avec le bouton « Dupliquer » de Shopify, et l’adresse du produit en garde la trace — y compris dans Google."
+       data-en="The URLs say it themselves: <code>spinal-rest-copy-copy-copy</code>, <code>memory-copy-copy-copy-copy</code>, <code>brick-copy-copy-copy-copy</code>. The mattress catalogue was built with Shopify’s Duplicate button, and the product URL still carries the evidence — including into Google."></p>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- two -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow" data-fr="Problème 2" data-en="Problem 2"></span>
+    <h2 data-fr="Deux produits peuvent vous faire livrer le mauvais lit"
+        data-en="Two products can get the wrong bed delivered"></h2>
+    <p class="lead" style="margin-top:1rem;max-width:46rem"
+       data-fr="Sur ces deux fiches, l’adresse dit un format et le classement de la boutique en dit un autre. Le client qui filtre par format ne reçoit pas ce que l’adresse lui a promis."
+       data-en="On these two products the URL says one size and the store’s own filing says another. A customer filtering by size does not get what the URL promised them."></p>
+
+    <div class="tablewrap" style="margin-top:2rem">
+      <table class="ctable">
+        <thead>
+          <tr>
+            <th data-fr="Adresse du produit" data-en="Product URL"></th>
+            <th data-fr="L’adresse dit" data-en="URL says"></th>
+            <th data-fr="Classé comme" data-en="Filed as"></th>
+          </tr>
+        </thead>
+        <tbody id="conflicts"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------- three -->
+<section class="section band">
+  <div class="wrap">
+    <div class="grid g-2" style="gap:clamp(2rem,5vw,4rem);align-items:start">
+      <div>
+        <span class="eyebrow" data-fr="Problème 3" data-en="Problem 3"></span>
+        <h2 data-fr="Personne ne cherche « Monroe »" data-en="Nobody searches for “Monroe”"></h2>
+        <p class="lead" style="margin-top:1rem"
+           data-fr="115 des 305 produits portent un nom de modèle ou un code — « Monroe », « Cyprès », « 260 Queen Chêne blanchi ». Ce sont des noms de fournisseur, pas des termes de recherche. La page se classe pour zéro requête."
+           data-en="115 of the 305 products are named with a model name or a code — “Monroe”, “Cyprès”, “260 Queen Chêne blanchi”. Those are supplier names, not search terms. The page ranks for nothing."></p>
+      </div>
+      <div>
+        <div class="ba">
+          <p class="ba__tag ba__tag--bad" data-fr="Aujourd’hui" data-en="Today"></p>
+          <p class="ba__t">Monroe</p>
+          <p class="ba__m" data-fr="Titre de la page : « Monroe – Meuble Divino ». Aucune méta-description."
+             data-en="Page title: “Monroe – Meuble Divino”. No meta description."></p>
+        </div>
+        <div class="ba ba--good">
+          <p class="ba__tag" data-fr="Proposé" data-en="Proposed"></p>
+          <p class="ba__t" data-fr="Canapé Monroe 3 places — aspect cuir gris, 75 po"
+             data-en="Monroe 3-Seat Sofa — grey leather-look, 75 in"></p>
+          <p class="ba__m" data-fr="Titre : « Canapé Monroe 3 places, aspect cuir gris | Meuble Divino Montréal ». Méta-description rédigée."
+             data-en="Title: “Monroe 3-Seat Sofa, grey leather-look | Meuble Divino Montreal”. Meta description written."></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- -------------------------------------------------------------- four -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow" data-fr="Le reste" data-en="The rest"></span>
+    <h2 data-fr="Sept autres choses, rapidement" data-en="Seven more, briefly"></h2>
+
+    <ul class="findings" style="margin-top:2rem">
+      <li>
+        <h3 data-fr="Le logo est une capture d’écran" data-en="The logo is a screenshot"></h3>
+        <p data-fr="Le fichier servi par la boutique s’appelle <code>Screenshot_2026-01-29_195225.png</code>. Il fait 723 px de large, il se floute sur un écran de téléphone et il ne peut pas être recoloré. La maquette utilise le même dessin, redessiné en vectoriel."
+           data-en="The file the store serves is named <code>Screenshot_2026-01-29_195225.png</code>. It is 723 px wide, it softens on a phone screen, and it cannot be recoloured. This demo uses the same mark, redrawn as vector."></p>
+      </li>
+      <li>
+        <h3 data-fr="Trois bleus de marque différents" data-en="Three different brand blues"></h3>
+        <p data-fr="La feuille de style contient <code>#2C437E</code>, <code>#002D62</code> et un vert-bleu <code>#108474</code> égaré. Une marque, une couleur."
+           data-en="The stylesheet carries <code>#2C437E</code>, <code>#002D62</code> and a stray teal <code>#108474</code>. One brand, one colour."></p>
+      </li>
+      <li>
+        <h3 data-fr="Judge.me est installé et vide" data-en="Judge.me is installed and empty"></h3>
+        <p data-fr="L’application d’avis est déjà payée et ne contient aucun avis. C’est la preuve sociale la moins chère qui existe, et elle n’est pas branchée."
+           data-en="The reviews app is already paid for and holds no reviews. It is the cheapest social proof there is, and it is not plugged in."></p>
+      </li>
+      <li>
+        <h3 data-fr="Aucune méta-description" data-en="No meta descriptions"></h3>
+        <p data-fr="Les pages produits n’en ont pas. Google écrit alors lui-même le texte affiché sous votre lien, à partir de ce qu’il trouve."
+           data-en="The product pages have none. Google then writes the text under your link itself, from whatever it finds."></p>
+      </li>
+      <li>
+        <h3 data-fr="Le bouton d’achat est couvert sur mobile"
+            data-en="The buy button is covered on mobile"></h3>
+        <p data-fr="La bulle WhatsApp et l’infobulle « Don’t miss out! » se posent toutes deux par-dessus « Ajouter au panier » sur un iPhone."
+           data-en="The WhatsApp bubble and the “Don’t miss out!” toast both sit on top of Add to Cart on an iPhone."></p>
+      </li>
+      <li>
+        <h3 data-fr="Deux applications de formulaires" data-en="Two form apps"></h3>
+        <p data-fr="Shopify Forms et Hulk Form Builder tournent en même temps. La page d’accueil pèse 824 Ko de HTML, avant les images."
+           data-en="Shopify Forms and Hulk Form Builder run at the same time. The home page ships 824 KB of HTML before a single image."></p>
+      </li>
+      <li>
+        <h3 data-fr="Les photos produit ne forment pas un ensemble"
+            data-en="The product photography isn’t a set"></h3>
+        <p data-fr="Fonds, angles et cadrages changent d’une fiche à l’autre, certaines images ont la taille incrustée dedans, et des noms de fichiers comme <code>ChatGPT_Image_Mar_24_2026.png</code> et <code>download_4.png</code> sont en ligne. Les 13 matelas de cette maquette sont les vôtres, repris au même angle et sous la même lumière."
+           data-en="Backgrounds, angles and crops change from listing to listing, some images have the size burned into them, and filenames like <code>ChatGPT_Image_Mar_24_2026.png</code> and <code>download_4.png</code> are live. The 13 mattresses in this demo are yours, re-shot at one angle under one light."></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section band--ink">
+  <div class="wrap wrap--text" style="text-align:center">
+    <h2 data-fr="Rien de tout cela n’est un problème de goût"
+        data-en="None of this is a matter of taste"></h2>
+    <p class="lead" style="color:#b9c1d2;margin-top:1.25rem;margin-inline:auto"
+       data-fr="Ce sont des défauts de structure, et ils se corrigent une fois. Le reste de cette maquette montre à quoi ressemble la boutique une fois qu’ils sont corrigés."
+       data-en="These are structural defects, and they get fixed once. The rest of this demo shows what the store looks like after they are."></p>
+    <div style="margin-top:2.5rem">
+      <a class="btn btn--light" href="index.html"
+         data-fr="Voir la maquette" data-en="See the demo"></a>
+    </div>
+  </div>
+</section>

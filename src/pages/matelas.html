@@ -1,0 +1,143 @@
+<!--
+title: Matelas à Montréal — 13 modèles, 4 formats | Meuble Divino
+desc:  Treize matelas, du 5 pouces d'appoint à l'euro-top Tencel. Choisissez votre format, comparez la fermeté, voyez le prix. Livraison gratuite sur l'île dès 249 $.
+nav:   matelas
+js:    src/js/catalog.js, src/js/matelas.js
+-->
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane">
+    <a href="index.html" data-fr="Accueil" data-en="Home"></a>
+    <span>/</span><span data-fr="Matelas" data-en="Mattresses"></span>
+  </nav>
+</div>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="shead shead--split" style="margin-bottom:0">
+      <div style="max-width:34rem">
+        <span class="eyebrow" data-fr="Matelas" data-en="Mattresses"></span>
+        <h1 data-fr="Treize matelas" data-en="Thirteen mattresses"></h1>
+        <p class="lead" style="margin-top:1.1rem"
+           data-fr="Du 5 pouces d’appoint à l’euro-top Tencel. Chaque modèle existe en quatre formats — choisissez le vôtre en haut, les prix suivent."
+           data-en="From the 5-inch spare-room mattress to the Tencel euro-top. Every model comes in four sizes — pick yours above and the prices follow."></p>
+      </div>
+      <p class="note" style="max-width:30rem"
+         data-fr="Un modèle = une fiche. Pas quatre annonces identiques qui vous laissent deviner laquelle est la vôtre."
+         data-en="One model = one page. Not four identical listings leaving you to guess which one is yours."></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="filters">
+      <div class="fgroup">
+        <span class="fgroup__label" data-fr="Format" data-en="Size"></span>
+        <button class="chip is-on" data-size="queen"
+                data-fr="Queen 60 po" data-en="Queen 60 in"></button>
+        <button class="chip" data-size="simple" data-fr="Simple 39 po" data-en="Twin 39 in"></button>
+        <button class="chip" data-size="double" data-fr="Double 54 po" data-en="Double 54 in"></button>
+        <button class="chip" data-size="king" data-fr="King 78 po" data-en="King 78 in"></button>
+      </div>
+
+      <div class="fgroup">
+        <span class="fgroup__label" data-fr="Fermeté" data-en="Feel"></span>
+        <button class="chip" data-feel="soft" data-fr="Moelleux" data-en="Soft"></button>
+        <button class="chip" data-feel="medium" data-fr="Moyen" data-en="Medium"></button>
+        <button class="chip" data-feel="firm" data-fr="Ferme" data-en="Firm"></button>
+      </div>
+
+      <p class="fcount" data-count></p>
+    </div>
+
+    <div class="grid g-4" id="grid" data-stagger></div>
+
+    <p id="empty" hidden class="lead" style="text-align:center;padding-block:4rem"
+       data-fr="Aucun matelas dans ce format et cette fermeté. Essayez une autre combinaison."
+       data-en="No mattress in that size and feel. Try another combination."></p>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------ compare -->
+<section class="section band">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow" data-fr="Comparer" data-en="Compare"></span>
+      <h2 data-fr="Les treize, côte à côte" data-en="All thirteen, side by side"></h2>
+      <p class="lead" style="margin-top:1rem"
+         data-fr="Le prix affiché est celui du format choisi plus haut."
+         data-en="The price shown is for the size selected above."></p>
+    </div>
+
+    <div class="tablewrap">
+      <table class="ctable">
+        <thead>
+          <tr>
+            <th data-fr="Modèle" data-en="Model"></th>
+            <th data-fr="Type" data-en="Type"></th>
+            <th data-fr="Épaisseur" data-en="Height"></th>
+            <th data-fr="Moelleux → ferme" data-en="Soft → firm"></th>
+            <th data-fr="Prix" data-en="Price"></th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="ctable"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- -------------------------------------------------------------- guide -->
+<section class="section">
+  <div class="wrap wrap--narrow">
+    <div class="shead" style="text-align:center">
+      <span class="eyebrow" data-fr="Guide" data-en="Guide"></span>
+      <h2 data-fr="Lequel prendre ?" data-en="Which one?"></h2>
+    </div>
+
+    <div class="grid g-3" data-stagger>
+      <div class="reveal">
+        <h3 style="font-size:1.15rem"
+            data-fr="Vous dormez sur le côté" data-en="You sleep on your side"></h3>
+        <p style="margin-top:.7rem;font-size:var(--t-small);color:var(--ink-soft)"
+           data-fr="Il faut que l’épaule et la hanche s’enfoncent. Visez moelleux à moyen : Repos Cloud, NovaSommeil, Lumina Deluxe."
+           data-en="Your shoulder and hip need to sink in. Go soft to medium: Cloud Rest, NovaSleep, Lumina Deluxe."></p>
+      </div>
+      <div class="reveal">
+        <h3 style="font-size:1.15rem"
+            data-fr="Vous dormez sur le dos ou le ventre" data-en="You sleep on your back or front"></h3>
+        <p style="margin-top:.7rem;font-size:var(--t-small);color:var(--ink-soft)"
+           data-fr="Le bassin ne doit pas creuser. Visez ferme : SpineAlign, Soutien Ferme, Orthoflex."
+           data-en="Your hips shouldn’t dip. Go firm: SpineAlign, Firm Support, Orthoflex."></p>
+      </div>
+      <div class="reveal">
+        <h3 style="font-size:1.15rem"
+            data-fr="C’est pour la chambre d’amis" data-en="It’s for the spare room"></h3>
+        <p style="margin-top:.7rem;font-size:var(--t-small);color:var(--ink-soft)"
+           data-fr="Quelques nuits par année ne justifient pas 900 $. Mousse 5 pouces, Orthoflex ou Confort Prestige."
+           data-en="A few nights a year doesn’t justify $900. The 5-inch foam, Orthoflex or Prestige Comfort."></p>
+      </div>
+    </div>
+
+    <div class="delivery" data-delivery style="margin-top:3rem">
+      <div class="delivery__head">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 8h11v8H3z"/><path d="M14 11h4l3 3v2h-7z"/>
+          <circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>
+        </svg>
+        <h4 data-fr="Quand puis-je l’avoir ?" data-en="When can I have it?"></h4>
+      </div>
+      <form class="delivery__form">
+        <label class="sr-only" for="pc-mat" data-fr="Code postal" data-en="Postal code">Code postal</label>
+        <input id="pc-mat" type="text" maxlength="7" autocomplete="postal-code"
+               data-fr-ph="H3L 2C2" data-en-ph="H3L 2C2">
+        <button class="btn" type="submit" data-fr="Vérifier" data-en="Check"></button>
+      </form>
+      <p class="delivery__out" data-delivery-out></p>
+      <p class="delivery__note"
+         data-fr="On monte le matelas et on repart avec l’ancien, sans frais."
+         data-en="We carry it up and take the old one away, at no charge."></p>
+    </div>
+  </div>
+</section>

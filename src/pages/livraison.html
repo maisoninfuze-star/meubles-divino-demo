@@ -1,0 +1,161 @@
+<!--
+title: Livraison, financement et garantie — Meuble Divino
+desc:  Livraison gratuite sur l'île de Montréal dès 249 $, montage inclus, financement en versements, garantie 2 ans et égalisation des prix.
+nav:   livraison
+js:    src/js/livraison.js
+-->
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane">
+    <a href="index.html" data-fr="Accueil" data-en="Home"></a>
+    <span>/</span><span data-fr="Livraison et financement" data-en="Delivery &amp; financing"></span>
+  </nav>
+</div>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div style="max-width:38rem">
+      <span class="eyebrow" data-fr="Après l’achat" data-en="After the sale"></span>
+      <h1 data-fr="La partie que personne n’explique" data-en="The part nobody explains"></h1>
+      <p class="lead" style="margin-top:1.1rem"
+         data-fr="Combien ça coûte de se faire livrer, quel jour ça arrive, qui monte les meubles, et ce qui se passe si quelque chose casse. Tout est ici, sans appeler."
+         data-en="What delivery costs, which day it lands, who assembles it, and what happens if something breaks. All of it here, without phoning."></p>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------ the tool -->
+<section class="section--tight">
+  <div class="wrap">
+    <div class="grid g-2" style="gap:clamp(2rem,4vw,4rem);align-items:start">
+      <div class="delivery" data-delivery style="margin-top:0">
+        <div class="delivery__head">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 8h11v8H3z"/><path d="M14 11h4l3 3v2h-7z"/>
+            <circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>
+          </svg>
+          <h4 data-fr="Votre code postal" data-en="Your postal code"></h4>
+        </div>
+        <form class="delivery__form">
+          <label class="sr-only" for="pc-liv" data-fr="Code postal" data-en="Postal code">Code postal</label>
+          <input id="pc-liv" type="text" maxlength="7" autocomplete="postal-code"
+                 data-fr-ph="H3L 2C2" data-en-ph="H3L 2C2">
+          <button class="btn" type="submit" data-fr="Vérifier" data-en="Check"></button>
+        </form>
+        <p class="delivery__out" data-delivery-out></p>
+        <p class="delivery__note"
+           data-fr="Les commandes passées avant 14 h partent le lendemain ouvrable. On ferme le dimanche pour la livraison."
+           data-en="Orders placed before 2 pm go out the next working day. No Sunday deliveries."></p>
+      </div>
+
+      <div>
+        <h2 style="font-size:var(--t-h3)" data-fr="Ce que ça coûte" data-en="What it costs"></h2>
+        <ul class="speclist" style="margin-top:1.25rem">
+          <li><span class="k" data-fr="Île de Montréal, 249 $ et plus"
+                    data-en="Island of Montreal, $249 and up"></span>
+              <span class="v" data-fr="Gratuit" data-en="Free"></span></li>
+          <li><span class="k" data-fr="Île de Montréal, moins de 249 $"
+                    data-en="Island of Montreal, under $249"></span>
+              <span class="v">45 $</span></li>
+          <li><span class="k" data-fr="Laval et Ouest-de-l’Île" data-en="Laval &amp; West Island"></span>
+              <span class="v">65 $</span></li>
+          <li><span class="k" data-fr="Rive-Sud et Rive-Nord" data-en="South &amp; North Shore"></span>
+              <span class="v">85 $</span></li>
+          <li><span class="k" data-fr="Montage des meubles" data-en="Furniture assembly"></span>
+              <span class="v" data-fr="Inclus" data-en="Included"></span></li>
+          <li><span class="k" data-fr="Reprise de l’ancien matelas" data-en="Old mattress removal"></span>
+              <span class="v" data-fr="Inclus" data-en="Included"></span></li>
+          <li><span class="k" data-fr="Cueillette au magasin" data-en="Store pickup"></span>
+              <span class="v" data-fr="Gratuit, même jour" data-en="Free, same day"></span></li>
+        </ul>
+        <p class="note" style="margin-top:1.25rem"
+           data-fr="Le seuil de 249 $ est celui de la boutique. Les tarifs sous le seuil et hors de l’île sont des valeurs de démonstration — à remplacer par vos vrais prix."
+           data-en="The $249 threshold is the store’s own. The under-threshold and off-island rates are demo placeholders — replace with your real prices."></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------- financement -->
+<section class="section band" id="financement">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow" data-fr="Financement" data-en="Financing"></span>
+      <h2 data-fr="Étalez-le" data-en="Spread it out"></h2>
+      <p class="lead" style="margin-top:1rem"
+         data-fr="Glissez le montant de votre commande pour voir le versement mensuel."
+         data-en="Drag your order total to see the monthly instalment."></p>
+    </div>
+
+    <div class="grid g-2" style="gap:clamp(2rem,4vw,4rem);align-items:center">
+      <div>
+        <label for="amt" class="fgroup__label"
+               data-fr="Montant de la commande" data-en="Order total"></label>
+        <input id="amt" type="range" min="250" max="5000" step="50" value="1500"
+               style="width:100%;margin-top:1rem;accent-color:var(--navy)">
+        <div class="row row--between" style="margin-top:.6rem;font-size:var(--t-small);color:var(--muted)">
+          <span>250 $</span><span>5 000 $</span>
+        </div>
+
+        <div class="opts" style="margin-top:2rem">
+          <button class="opt is-on" data-months="6"><b>6</b><span data-fr="mois" data-en="months"></span></button>
+          <button class="opt" data-months="12"><b>12</b><span data-fr="mois" data-en="months"></span></button>
+          <button class="opt" data-months="24"><b>24</b><span data-fr="mois" data-en="months"></span></button>
+        </div>
+      </div>
+
+      <div style="background:var(--paper);padding:clamp(1.5rem,3vw,2.5rem);text-align:center">
+        <p class="fgroup__label" data-fr="Votre versement" data-en="Your instalment"></p>
+        <p id="permo" class="serif tnum"
+           style="font-size:clamp(2.5rem,5vw,3.75rem);color:var(--ink);margin-top:.5rem"></p>
+        <p id="permo-sub" style="font-size:var(--t-small);color:var(--muted);margin-top:.5rem"></p>
+        <p class="note" style="margin-top:1.75rem;text-align:left"
+           data-fr="Chiffres indicatifs, versements égaux sans intérêts affichés. Les modalités réelles dépendent du prêteur et de l’approbation de crédit — à confirmer en magasin."
+           data-en="Illustrative figures, equal instalments with no rate shown. Real terms depend on the lender and credit approval — confirm in store."></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------ garantie -->
+<section class="section" id="garantie">
+  <div class="wrap">
+    <div class="grid g-3" data-stagger>
+      <div class="reveal">
+        <span class="eyebrow" data-fr="Garantie" data-en="Warranty"></span>
+        <h3 data-fr="Deux ans, sur tout" data-en="Two years, on everything"></h3>
+        <p style="margin-top:.9rem;font-size:var(--t-small);color:var(--ink-soft)"
+           data-fr="Garantie du fabricant de deux ans sur chaque meuble et chaque matelas que nous vendons. Un cadre qui casse, une couture qui lâche, un mécanisme d’inclinaison qui bloque : on s’en occupe."
+           data-en="A two-year manufacturer warranty on every piece and every mattress we sell. A frame that cracks, a seam that gives, a recliner that jams: we handle it."></p>
+      </div>
+      <div class="reveal" id="prix">
+        <span class="eyebrow" data-fr="Prix" data-en="Price"></span>
+        <h3 data-fr="On s’aligne" data-en="We’ll match it"></h3>
+        <p style="margin-top:.9rem;font-size:var(--t-small);color:var(--ink-soft)"
+           data-fr="Vous trouvez le même article moins cher chez un concurrent de la région ? Montrez-nous l’annonce et on égalise le prix. C’est plus simple que de vous laisser partir."
+           data-en="Found the same item cheaper at a local competitor? Show us the listing and we’ll match it. Simpler than letting you walk."></p>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow" data-fr="Retours" data-en="Returns"></span>
+        <h3 data-fr="Parlez-nous" data-en="Talk to us"></h3>
+        <p style="margin-top:.9rem;font-size:var(--t-small);color:var(--ink-soft)"
+           data-fr="Un matelas ne se retourne pas une fois dormi dessus, mais un problème se règle. Appelez le magasin — c’est le propriétaire qui répond, pas un centre d’appel."
+           data-en="A mattress can’t come back once you’ve slept on it, but a problem can be sorted. Call the store — the owner answers, not a call centre."></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="split band--ink">
+  <div class="media" style="aspect-ratio:16/10">
+    <img src="src/img/livraison.jpg" width="1248" height="780" loading="lazy"
+         alt="Livreurs montant un canapé emballé dans un escalier montréalais">
+  </div>
+  <div class="split__text">
+    <span class="eyebrow eyebrow--light" data-fr="Les escaliers" data-en="The staircase"></span>
+    <h2 data-fr="On connaît vos escaliers" data-en="We know your staircase"></h2>
+    <p class="lead" style="color:#b9c1d2;margin-top:1.25rem"
+       data-fr="Un triplex du Plateau avec un escalier tournant, ce n’est pas un entrepôt de banlieue. Dites-nous l’étage et la largeur de la porte au moment de commander — et si le sommier ne passe pas, on vous propose le modèle divisé avant la livraison, pas pendant."
+       data-en="A Plateau triplex with a turning staircase is not a suburban warehouse. Tell us the floor and the door width when you order — and if the box spring won’t make the turn, we offer you the split one before delivery day, not during."></p>
+  </div>
+</section>

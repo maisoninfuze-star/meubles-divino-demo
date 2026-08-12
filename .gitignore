@@ -1,0 +1,12 @@
+# Scratch from the render passes. Nothing in the build reads these — the image
+# scripts pull their reference photos straight from Divino's CDN — so they are
+# 6 MB of re-downloadable input rather than source.
+assets/
+
+# Raw fal video renders. scripts/encode_video.sh turns these into the mp4/webm
+# that ship in src/video/; the originals are ~20 MB and serve no purpose here.
+src/video/*.raw.mp4
+
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,193 @@
+<!--
+title: Canapé Monroe — 3 places, causeuse, fauteuil | Meuble Divino
+desc:  Le canapé Monroe en aspect cuir gris, offert en 3 places (75 po), causeuse (58 po) et fauteuil (32 po). Cadre en bois massif, ressorts ensachés. Livré sur l'île de Montréal.
+nav:   salon
+js:    src/js/monroe.js
+-->
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane">
+    <a href="index.html" data-fr="Accueil" data-en="Home"></a>
+    <span>/</span><a href="index.html#rooms" data-fr="Salon" data-en="Living room"></a>
+    <span>/</span><span>Monroe</span>
+  </nav>
+</div>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="pdp">
+
+      <!-- ------------------------------------------------------- gallery -->
+      <div class="gallery" data-gallery-custom>
+        <div class="media media--43 gallery__main">
+          <img id="gmain" src="src/img/monroe-room.jpg" width="1184" height="888"
+               fetchpriority="high"
+               alt="Canapé Monroe trois places dans un salon clair">
+        </div>
+        <div class="gallery__thumbs" id="gthumbs"></div>
+      </div>
+
+      <!-- ---------------------------------------------------------- info -->
+      <div class="pdp__info">
+        <p class="pdp__eyebrow" data-fr="Canapé · Aspect cuir" data-en="Sofa · Leather-look"></p>
+        <h1 class="pdp__title">Monroe</h1>
+        <p class="pdp__sub"
+           data-fr="Aspect cuir gris · cadre en bois massif · pieds en métal noir"
+           data-en="Grey leather-look · solid wood frame · black metal legs"></p>
+
+        <p class="pdp__price">
+          <span id="price">550 $</span>
+          <s id="was" hidden></s>
+        </p>
+        <p class="pdp__fin" id="fin"></p>
+
+        <!-- configuration -->
+        <div class="pdp__block">
+          <h4 data-fr="Configuration" data-en="Configuration"></h4>
+          <div class="opts" id="opts"></div>
+        </div>
+
+        <!-- add -->
+        <div class="pdp__block">
+          <button class="btn btn--block btn--lg" id="add"
+                  data-fr="Ajouter au panier" data-en="Add to bag"></button>
+          <ul class="assure">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              <span data-fr="En stock au magasin d’Ahuntsic" data-en="In stock at the Ahuntsic store"></span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              <span data-fr="Livraison gratuite sur l’île dès 249 $" data-en="Free island delivery over $249"></span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+              <span data-fr="Garantie 2 ans du fabricant" data-en="2-year manufacturer warranty"></span></li>
+          </ul>
+        </div>
+
+        <!-- ------------------------------------------------- the fit tool -->
+        <div class="fit pdp__block" id="fit">
+          <h4 data-fr="Est-ce que ça rentre ?" data-en="Will it fit?"></h4>
+          <p class="fit__intro"
+             data-fr="Mesurez votre pièce une fois. On vous montre ce qu’il reste comme passage."
+             data-en="Measure your room once. We’ll show you the walkway you’d be left with."></p>
+
+          <div class="fit__inputs">
+            <div class="fit__field">
+              <label for="rw" data-fr="Largeur du mur (pi)" data-en="Wall width (ft)"></label>
+              <input id="rw" type="number" min="4" max="40" step="0.5" value="12">
+            </div>
+            <div class="fit__field">
+              <label for="rd" data-fr="Profondeur (pi)" data-en="Room depth (ft)"></label>
+              <input id="rd" type="number" min="4" max="40" step="0.5" value="10">
+            </div>
+          </div>
+
+          <div class="fit__plan">
+            <svg id="plan" viewBox="0 0 400 260" role="img"
+                 data-fr-label="Plan de la pièce vue de haut avec le canapé placé contre le mur"
+                 data-en-label="Top-down room plan with the sofa placed against the wall"></svg>
+          </div>
+
+          <p class="fit__verdict" id="verdict"></p>
+          <p style="margin-top:.9rem;font-size:var(--t-micro);color:#8d97ac"
+             data-fr="Calculé avec une profondeur de 35 po et un passage confortable de 30 po."
+             data-en="Based on a 35 in depth and a comfortable 30 in walkway."></p>
+        </div>
+
+        <!-- delivery -->
+        <div class="delivery" data-delivery>
+          <div class="delivery__head">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 8h11v8H3z"/><path d="M14 11h4l3 3v2h-7z"/>
+              <circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>
+            </svg>
+            <h4 data-fr="Quand puis-je l’avoir ?" data-en="When can I have it?"></h4>
+          </div>
+          <form class="delivery__form">
+            <label class="sr-only" for="pc-mon" data-fr="Code postal" data-en="Postal code">Code postal</label>
+            <input id="pc-mon" type="text" maxlength="7" autocomplete="postal-code"
+                   data-fr-ph="H3L 2C2" data-en-ph="H3L 2C2">
+            <button class="btn" type="submit" data-fr="Vérifier" data-en="Check"></button>
+          </form>
+          <p class="delivery__out" data-delivery-out></p>
+        </div>
+
+        <!-- specs -->
+        <div class="pdp__block">
+          <h4 data-fr="Détails" data-en="Details"></h4>
+          <ul class="speclist">
+            <li><span class="k" data-fr="Largeur" data-en="Width"></span>
+                <span class="v" id="specw">75 po</span></li>
+            <li><span class="k" data-fr="Profondeur" data-en="Depth"></span>
+                <span class="v" data-fr="35 po" data-en="35 in"></span></li>
+            <li><span class="k" data-fr="Revêtement" data-en="Upholstery"></span>
+                <span class="v" data-fr="Aspect cuir gris" data-en="Grey leather-look"></span></li>
+            <li><span class="k" data-fr="Cadre" data-en="Frame"></span>
+                <span class="v" data-fr="Bois massif" data-en="Solid wood"></span></li>
+            <li><span class="k" data-fr="Assise" data-en="Seat"></span>
+                <span class="v" data-fr="Ressorts ensachés + mousse" data-en="Pocket springs + foam"></span></li>
+            <li><span class="k" data-fr="Pieds" data-en="Legs"></span>
+                <span class="v" data-fr="Métal noir" data-en="Black metal"></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------ the copy -->
+<section class="split band">
+  <div class="media media--film" style="aspect-ratio:1/1">
+    <img src="src/img/hero-detail-poster.jpg" alt="" aria-hidden="true">
+    <video data-autoplay muted loop playsinline preload="none"
+           poster="src/img/hero-detail-poster.jpg"
+           aria-label="Lumière rasante sur la couture du canapé Monroe">
+      <source src="src/video/hero-detail.webm" type="video/webm">
+      <source src="src/video/hero-detail.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="split__text">
+    <span class="eyebrow" data-fr="Le détail" data-en="The detail"></span>
+    <h2 data-fr="Ce que vous touchez" data-en="What you actually touch"></h2>
+    <p class="lead" style="margin-top:1.25rem"
+       data-fr="Le revêtement aspect cuir s’essuie avec un linge humide — c’est le canapé qu’on vend aux familles avec un chien et deux enfants. Les coussins d’assise reposent sur des ressorts ensachés, pas sur une simple sangle, donc l’assise ne s’affaisse pas au milieu après un an."
+       data-en="The leather-look surface wipes clean with a damp cloth — this is the sofa we sell to families with a dog and two kids. The seat cushions sit on pocket springs rather than a webbing strap, so the middle doesn’t sag after a year."></p>
+    <p style="margin-top:1rem;font-size:var(--t-small);color:var(--muted)"
+       data-fr="Les trois pièces se vendent séparément. Beaucoup de clients prennent le 3 places et le fauteuil, et sautent la causeuse."
+       data-en="The three pieces sell separately. Plenty of customers take the 3-seat and the armchair, and skip the loveseat."></p>
+  </div>
+</section>
+
+<!-- ---------------------------------------------------------- the family -->
+<section class="section">
+  <div class="wrap">
+    <div class="shead">
+      <span class="eyebrow" data-fr="La collection" data-en="The collection"></span>
+      <h2 data-fr="Trois pièces, un même tissu" data-en="Three pieces, one fabric"></h2>
+    </div>
+
+    <div class="grid g-3" data-stagger>
+      <div class="card reveal">
+        <div class="media media--43"><img src="src/img/monroe-room.jpg" width="1184" height="888"
+             loading="lazy" alt="Canapé Monroe 3 places"></div>
+        <div class="card__body">
+          <h3 class="card__name" data-fr="3 places — 75 po" data-en="3-seat — 75 in"></h3>
+          <p class="card__price">550 $</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="media media--43"><img src="src/img/monroe-loveseat.jpg" width="1184" height="888"
+             loading="lazy" alt="Causeuse Monroe"></div>
+        <div class="card__body">
+          <h3 class="card__name" data-fr="Causeuse — 58 po" data-en="Loveseat — 58 in"></h3>
+          <p class="card__price">450 $</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="media media--43"><img src="src/img/monroe-armchair.jpg" width="1184" height="888"
+             loading="lazy" alt="Fauteuil Monroe"></div>
+        <div class="card__body">
+          <h3 class="card__name" data-fr="Fauteuil — 32 po" data-en="Armchair — 32 in"></h3>
+          <p class="card__price">330 $</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

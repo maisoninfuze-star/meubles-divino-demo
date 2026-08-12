@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-label="Meuble Divino">
+  <title>Meuble Divino</title>
+  <!--
+    Divino's mark, redrawn as vector. The live site serves this as
+    Screenshot_2026-01-29_195225.png — a 723px raster that softens on a
+    retina screen and cannot be recoloured. Same armchair, same navy,
+    now scalable and themeable via currentColor.
+  -->
+  <g fill="none">
+    <!-- the navy page the chair sits against -->
+    <path d="M18 34 L150 14 L150 176 L18 196 Z" fill="#2c437e"/>
+
+    <!-- Armchair, drawn in white so it reads against the navy panel and as
+         outline where it overhangs to the right. Back, two arms, seat rail and
+         two splayed legs — the same five parts as the original mark. -->
+    <g stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="86" y="42" width="90" height="82" rx="17"/>
+      <rect x="56" y="78" width="34" height="54" rx="15"/>
+      <rect x="172" y="78" width="34" height="54" rx="15"/>
+      <rect x="50" y="124" width="162" height="27" rx="9"/>
+      <path d="M70 151 l-13 33"/>
+      <path d="M192 151 l13 33"/>
+    </g>
+  </g>
+
+  <!-- wordmark -->
+  <g fill="#2c437e" font-family="Fraunces, 'Iowan Old Style', Georgia, serif"
+     font-weight="600" font-size="76" letter-spacing="-1">
+    <text x="248" y="92">Meuble</text>
+    <text x="248" y="168">Divino</text>
+  </g>
+</svg>

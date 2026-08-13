@@ -587,8 +587,8 @@
 .on-navy .ctable th, .on-navy .ctable td { border-bottom-color: var(--line-dk-soft); }
 .on-navy .ctable tr:hover td { background: oklch(1 0 0 / 0.05); }
 
-/* Prices are navy on the page and amber inside a navy band — amber type on
-   white measures 2.7:1 and is reserved for fills and dark grounds. */
+/* Prices are navy on the page and light blue inside a navy band: navy on navy
+   is invisible, and there is no warm accent to fall back on. */
 .on-navy .card__price, .on-navy .plate-card__price, .on-navy .feature__price,
 .on-navy .pdp__price, .on-navy .stat__n, .on-navy .strip__price,
 .on-navy .delivery__out b, .on-navy .pin__step .num,

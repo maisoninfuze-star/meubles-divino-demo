@@ -99,11 +99,11 @@ look like the client's own site.
 | Was | Is | Why |
 |---|---|---|
 | Sticky bar, logo left, nav centre, cart right | Minimal top row plus a full-screen overlay menu with hover previews | The three-zone commerce header is the strongest structural resemblance to the live store |
-| Four-item trust strip | Running marquee in amber | The strip is on their site and on every Shopify theme |
+| Four-item trust strip | Running marquee on a pale blue band | The strip is on their site and on every Shopify theme |
 | `01 / 02 / 03` chapter numbers | Removed | Numbered section markers are scaffolding unless the section is genuinely a sequence |
 | Tracked uppercase eyebrow on every section | Removed | Kicker-per-section is AI grammar, not voice |
 | Four-tile room grid | Hover-reveal index: text rows, image tracks the cursor | A tile grid is what the live store already does |
-| Product cards on white | Colour plates: the product on amber, navy and pale fields, with one photographic plate for variety | The plates are the lane |
+| Product cards on white | Colour plates: the product on pale blue and navy fields, with one photographic plate for variety | The plates are the lane |
 | Fade-and-rise on every section | Motion matched per section; one signature load | Uniform scroll-reveal is the saturated default |
 
 ## Motion

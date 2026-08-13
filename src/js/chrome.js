@@ -10,15 +10,20 @@
      the pages whose hero is short. */
   var bar = document.querySelector('[data-topline]');
   if (bar) {
-    var first = document.querySelector('main > section');
+    // Only the page with a film behind the bar gets the light-on-photograph
+    // treatment. Everywhere else the bar sits on white from the first pixel,
+    // and inheriting `is-over` there paints white type on a white page.
+    var film = document.querySelector('main > section.film');
     var trigger = function () {
-      var h = first ? Math.min(first.offsetHeight - 90, innerHeight * 0.7) : 90;
-      return Math.max(h, 60);
+      return film ? Math.max(film.offsetHeight - 90, 60) : 24;
     };
-    var solid = null;
+    var state = null;
     var onScroll = function () {
-      var want = scrollY > trigger();
-      if (want !== solid) { solid = want; bar.classList.toggle('is-solid', want); }
+      var past = scrollY > trigger();
+      if (past === state) return;
+      state = past;
+      bar.classList.toggle('is-solid', past);
+      bar.classList.toggle('is-over', !!film && !past);
     };
     addEventListener('scroll', onScroll, { passive: true });
     addEventListener('resize', onScroll);

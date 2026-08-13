@@ -11,7 +11,7 @@
    ========================================================================== */
 .film {
   position: relative; height: 100svh; min-height: 560px; max-height: 1000px;
-  overflow: hidden; background: var(--soil);
+  overflow: hidden; background: var(--navy-deep); color: var(--on-dark);
 }
 .film__media { position: absolute; inset: 0; }
 .film__media img, .film__media video { width: 100%; height: 100%; object-fit: cover; }
@@ -24,21 +24,21 @@
 .film__scrim {
   position: absolute; inset: 0; z-index: 2;
   background:
-    linear-gradient(180deg, oklch(0.19 0.021 62 / 0.44) 0%, oklch(0.19 0.021 62 / 0) 26%),
+    linear-gradient(180deg, oklch(0.232 0.062 267 / 0.38) 0%, oklch(0.232 0.062 267 / 0) 20%),
     linear-gradient(0deg,
-      oklch(0.19 0.021 62 / 0.94) 0%, oklch(0.19 0.021 62 / 0.68) 22%,
-      oklch(0.19 0.021 62 / 0.20) 46%, oklch(0.19 0.021 62 / 0) 66%);
+      oklch(0.232 0.062 267 / 0.92) 0%, oklch(0.232 0.062 267 / 0.60) 15%,
+      oklch(0.232 0.062 267 / 0.16) 35%, oklch(0.232 0.062 267 / 0) 52%);
 }
 
 .film__body { position: absolute; inset: auto 0 0 0; z-index: 3; padding-bottom: clamp(2.5rem, 6vh, 5rem); }
 .film__body .wrap { display: grid; gap: clamp(1.5rem, 4vw, 3rem); align-items: end; }
 @media (min-width: 900px) { .film__body .wrap { grid-template-columns: minmax(0, 1fr) auto; } }
 
-.film__title { color: var(--bone); max-width: 13em; }
-.film__title i { font-style: normal; color: var(--ochre); }
+.film__title { color: var(--on-dark); max-width: 13em; }
+.film__title i { font-style: normal; color: var(--accent); }
 
 .film__aside { max-width: 26rem; }
-.film__aside p { color: var(--bone-dim); font-size: var(--t-small); line-height: 1.6; }
+.film__aside p { color: var(--on-dark-dim); font-size: var(--t-small); line-height: 1.6; }
 .film__aside .row { margin-top: 1.5rem; gap: 0.6rem; }
 
 /* ==========================================================================
@@ -48,10 +48,9 @@
 .phead h1 { max-width: 14em; }
 .phead .lead { margin-top: 1.5rem; }
 
-.crumbs { font-size: var(--t-micro); color: var(--bone-mute); margin-bottom: 1.5rem; }
-.crumbs a { color: var(--bone-mute); }
-.crumbs a:hover { color: var(--ochre); }
-.on-bone .crumbs, .on-bone .crumbs a { color: var(--ink-mute); }
+.crumbs { font-size: var(--t-micro); color: var(--ink-mute); margin-bottom: 1.5rem; }
+.crumbs a { color: var(--ink-mute); }
+.crumbs a:hover { color: var(--accent); }
 
 /* ==========================================================================
    section head
@@ -61,8 +60,7 @@
   display: flex; align-items: flex-end; justify-content: space-between;
   gap: 2rem; flex-wrap: wrap; max-width: none;
 }
-.shead p { margin-top: 1.1rem; color: var(--bone-dim); max-width: 46ch; }
-.on-bone .shead p { color: var(--ink-dim); }
+.shead p { margin-top: 1.1rem; color: var(--ink-dim); max-width: 46ch; }
 
 /* A statement is a heading doing the work of a paragraph: used once a page. */
 .statement {
@@ -71,7 +69,7 @@
   font-size: clamp(1.6rem, 3.4vw, 2.9rem); line-height: 1.06;
   letter-spacing: -0.035em; max-width: 18em; text-wrap: pretty;
 }
-.statement i { font-style: normal; color: var(--ochre); }
+.statement i { font-style: normal; color: var(--accent); }
 
 /* ==========================================================================
    plates — the product on a field of pigment
@@ -93,14 +91,14 @@
 .plate-card__field img {
   width: 100%; height: 100%; object-fit: contain;
   transition: transform 0.9s var(--ease);
-  filter: drop-shadow(0 24px 40px oklch(0.19 0.021 62 / 0.22));
+  filter: drop-shadow(0 24px 40px oklch(0.232 0.062 267 / 0.22));
 }
 .plate-card:hover .plate-card__field img { transform: scale(1.05) translateY(-2%); }
 
 /* A photographic plate: the shot fills the field instead of floating on it.
    Mixing one of these among the pigment plates stops the row reading as four
    of the same object. */
-.plate-card__field--photo { padding: 0; background: var(--soil-up); }
+.plate-card__field--photo { padding: 0; background: var(--surface-2); }
 .plate-card__field--photo img {
   object-fit: cover; filter: none;
   /* The source is a wide room shot; a centred 4:3 crop lands on the rug, so
@@ -115,9 +113,9 @@
 }
 .plate-card__name { font-family: var(--display); font-weight: 800;
   font-variation-settings: "wdth" 108, "opsz" 24; font-size: 1.15rem; letter-spacing: -0.02em; }
-.plate-card__price { font-size: var(--t-small); font-weight: 600; color: var(--ochre);
+.plate-card__price { font-size: var(--t-small); font-weight: 700; color: var(--navy);
                      font-variant-numeric: tabular-nums; white-space: nowrap; }
-.plate-card__meta { font-size: var(--t-micro); color: var(--bone-mute); margin-top: 0.25rem; }
+.plate-card__meta { font-size: var(--t-micro); color: var(--ink-mute); margin-top: 0.25rem; }
 
 /* ==========================================================================
    feature — a product given a whole band
@@ -128,15 +126,15 @@
 
 .feature__text { padding: clamp(3rem, 7vw, 6.5rem) 0; align-self: center; }
 .feature__text h2 { max-width: 9em; }
-.feature__text p { margin-top: 1.35rem; max-width: 38ch; color: var(--bone-dim); }
+.feature__text p { margin-top: 1.35rem; max-width: 38ch; color: var(--ink-dim); }
 .feature__price {
   margin-top: 2rem; font-family: var(--display); font-weight: 800;
   font-variation-settings: "wdth" 112, "opsz" 40;
   font-size: clamp(1.9rem, 3.4vw, 2.8rem); letter-spacing: -0.035em;
-  color: var(--ochre); font-variant-numeric: tabular-nums;
+  color: var(--navy); font-variant-numeric: tabular-nums;
 }
 .feature__price small { font-family: var(--sans); font-size: var(--t-small);
-                        font-weight: 500; color: var(--bone-mute); letter-spacing: 0; }
+                        font-weight: 500; color: var(--ink-mute); letter-spacing: 0; }
 .feature__media { position: relative; min-height: 320px; }
 .feature__media img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
 @media (max-width: 899px) { .feature__media { order: -1; aspect-ratio: 4 / 3; min-height: 0; } }
@@ -160,10 +158,10 @@
 .pin__steps { display: grid; gap: clamp(2.5rem, 8vh, 6rem); }
 .pin__step { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 .pin__step h3 { margin-bottom: 0.8rem; }
-.pin__step p { color: var(--bone-dim); max-width: 44ch; }
+.pin__step p { color: var(--ink-dim); max-width: 44ch; }
 .pin__step .num {
   font-family: var(--sans); font-size: var(--t-micro); font-weight: 700;
-  color: var(--ochre); display: block; margin-bottom: 0.9rem;
+  color: var(--navy); display: block; margin-bottom: 0.9rem;
   font-variant-numeric: tabular-nums;
 }
 
@@ -171,8 +169,7 @@
    product card
    ========================================================================== */
 .card { display: block; position: relative; }
-.card .media { background: var(--soil-up); }
-.on-bone .card .media { background: oklch(0.90 0.010 84); }
+.card .media { background: var(--surface-3); }
 /* The renderers emit name, meta and price as flat siblings, so a flex row puts
    all three side by side and squeezes each into a column one word wide. A grid
    keeps the markup flat and still stacks the text under the name with the price
@@ -188,15 +185,13 @@
   font-variation-settings: "wdth" 108, "opsz" 24; font-size: 1.1rem;
   letter-spacing: -0.02em; text-wrap: balance;
 }
-.card__meta { grid-column: 1; font-size: var(--t-micro); color: var(--bone-mute); margin-top: 0.3rem; }
-.on-bone .card__meta { color: var(--ink-mute); }
+.card__meta { grid-column: 1; font-size: var(--t-micro); color: var(--ink-mute); margin-top: 0.3rem; }
 .card__price {
   grid-column: 2; grid-row: 1; justify-self: end; text-align: right;
-  font-size: var(--t-small); font-weight: 700; color: var(--ochre);
+  font-size: var(--t-small); font-weight: 700; color: var(--navy);
   font-variant-numeric: tabular-nums; white-space: nowrap;
 }
-.card__from { display: block; font-size: var(--t-micro); font-weight: 400; color: var(--bone-mute); }
-.on-bone .card__price { color: var(--ink); }
+.card__from { display: block; font-size: var(--t-micro); font-weight: 400; color: var(--ink-mute); }
 
 /* ==========================================================================
    split — image beside copy
@@ -205,8 +200,7 @@
 @media (min-width: 860px) { .split { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .split--flip .split__text { order: -1; }
 .split__text h2 { margin-bottom: 1.2rem; }
-.split__text p { color: var(--bone-dim); }
-.on-bone .split__text p { color: var(--ink-dim); }
+.split__text p { color: var(--ink-dim); }
 
 /* ==========================================================================
    stats — used sparingly, never as a hero
@@ -215,11 +209,9 @@
   font-family: var(--display); font-weight: 800;
   font-variation-settings: "wdth" 114, "opsz" 48;
   font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 0.9;
-  letter-spacing: -0.045em; color: var(--ochre); font-variant-numeric: tabular-nums;
+  letter-spacing: -0.045em; color: var(--navy); font-variant-numeric: tabular-nums;
 }
-.stat__l { font-size: var(--t-small); color: var(--bone-dim); margin-top: 0.7rem; max-width: 24ch; }
-.on-bone .stat__l { color: var(--ink-dim); }
-.on-bone .stat__n { color: var(--ink); }
+.stat__l { font-size: var(--t-small); color: var(--ink-dim); margin-top: 0.7rem; max-width: 24ch; }
 
 /* ==========================================================================
    spec list — key/value rows
@@ -230,9 +222,7 @@
   padding: 0.75rem 0; border-bottom: 1px solid var(--line-soft);
   font-size: var(--t-small);
 }
-.on-bone .speclist li { border-bottom-color: var(--line-ink); }
-.speclist .k { color: var(--bone-mute); }
-.on-bone .speclist .k { color: var(--ink-mute); }
+.speclist .k { color: var(--ink-mute); }
 .speclist .v { text-align: right; font-weight: 500; }
 
 /* ==========================================================================
@@ -241,24 +231,20 @@
 .opts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .opt {
   padding: 0.7em 1.1em; border: 1px solid var(--line); background: transparent;
-  font-size: var(--t-small); font-weight: 500; color: var(--bone-dim);
+  font-size: var(--t-small); font-weight: 500; color: var(--ink-dim);
   transition: border-color 0.3s var(--ease), color 0.3s var(--ease), background 0.3s var(--ease);
 }
-.opt:hover { border-color: var(--bone-dim); color: var(--bone); }
-.opt.is-on { background: var(--ochre); border-color: var(--ochre); color: oklch(0.19 0.021 62); font-weight: 600; }
+.opt:hover { border-color: var(--ink-dim); color: var(--ink); }
+.opt.is-on { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 600; }
 .opt[disabled] { opacity: 0.35; cursor: not-allowed; }
 .opt small { display: block; font-size: var(--t-micro); font-weight: 400; opacity: 0.75; }
 
-.on-bone .opt { border-color: var(--line-ink); color: var(--ink-dim); }
-.on-bone .opt:hover { border-color: var(--ink); color: var(--ink); }
-.on-bone .opt.is-on { background: var(--ink); border-color: var(--ink); color: var(--bone); }
 
 .chip {
   display: inline-flex; align-items: center; gap: 0.4rem;
   padding: 0.45em 0.8em; border: 1px solid var(--line);
-  font-size: var(--t-micro); font-weight: 500; color: var(--bone-dim);
+  font-size: var(--t-micro); font-weight: 500; color: var(--ink-dim);
 }
-.on-bone .chip { border-color: var(--line-ink); color: var(--ink-dim); }
 
 /* ==========================================================================
    filter group
@@ -266,9 +252,8 @@
 .fgroup { margin-bottom: 1.75rem; }
 .fgroup__label {
   display: block; font-size: var(--t-micro); font-weight: 700;
-  color: var(--bone-mute); margin-bottom: 0.7rem; letter-spacing: 0.06em;
+  color: var(--ink-mute); margin-bottom: 0.7rem; letter-spacing: 0.06em;
 }
-.on-bone .fgroup__label { color: var(--ink-mute); }
 
 /* ==========================================================================
    PDP
@@ -280,79 +265,69 @@
 /* Product-type label above the name. This one is a real label — it says what
    the thing is — not the tracked kicker repeated above every section. */
 .pdp__eyebrow {
-  font-size: var(--t-micro); font-weight: 600; color: var(--ochre);
+  font-size: var(--t-micro); font-weight: 600; color: var(--navy);
   margin-bottom: 0.8rem;
 }
-.on-bone .pdp__eyebrow { color: var(--ink-dim); }
 
 .pdp__title { margin-bottom: 0.6rem; }
-.pdp__sub { color: var(--bone-mute); font-size: var(--t-small); }
+.pdp__sub { color: var(--ink-mute); font-size: var(--t-small); }
 .pdp__price {
   font-family: var(--display); font-weight: 800;
   font-variation-settings: "wdth" 112, "opsz" 40;
   font-size: clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing: -0.035em;
-  color: var(--ochre); font-variant-numeric: tabular-nums; margin-block: 1.5rem 0.4rem;
+  color: var(--navy); font-variant-numeric: tabular-nums; margin-block: 1.5rem 0.4rem;
 }
-.pdp__fin { font-size: var(--t-small); color: var(--bone-dim); }
+.pdp__fin { font-size: var(--t-small); color: var(--ink-dim); }
 .pdp__block { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .pdp__block:first-of-type { border-top: 0; padding-top: 0; }
 
 /* gallery */
 .gallery { display: grid; gap: 0.75rem; }
-.gallery__main { aspect-ratio: 4 / 3; background: var(--soil-up); overflow: hidden; }
+.gallery__main { aspect-ratio: 4 / 3; background: var(--surface-3); overflow: hidden; }
 .gallery__main img { width: 100%; height: 100%; object-fit: cover; }
 .gallery__thumbs { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 0.6rem; }
 .gallery__thumbs button { aspect-ratio: 1; overflow: hidden; border: 1px solid transparent; opacity: 0.6;
   transition: opacity 0.3s var(--ease), border-color 0.3s var(--ease); }
 .gallery__thumbs button:hover { opacity: 1; }
-.gallery__thumbs button.is-on { opacity: 1; border-color: var(--ochre); }
+.gallery__thumbs button.is-on { opacity: 1; border-color: var(--navy); }
 .gallery__thumbs img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ==========================================================================
    fit tool
    ========================================================================== */
-.fit { background: var(--soil-up); padding: clamp(1.5rem, 3.5vw, 2.5rem); }
-.on-bone .fit { background: oklch(0.90 0.010 84); }
+.fit { background: var(--surface-2); padding: clamp(1.5rem, 3.5vw, 2.5rem); }
 .fit__fields { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-block: 1.25rem; }
 .fit__field { flex: 1 1 8rem; }
-.fit__field label { display: block; font-size: var(--t-micro); color: var(--bone-mute); margin-bottom: 0.4rem; }
-.on-bone .fit__field label { color: var(--ink-mute); }
+.fit__field label { display: block; font-size: var(--t-micro); color: var(--ink-mute); margin-bottom: 0.4rem; }
 .fit__field input {
-  width: 100%; padding: 0.8em 0.9em; background: var(--soil);
-  border: 1px solid var(--line); color: var(--bone);
+  width: 100%; padding: 0.8em 0.9em; background: #fff;
+  border: 1px solid var(--line); color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
-.on-bone .fit__field input { background: var(--bone); border-color: var(--line-ink); color: var(--ink); }
-.fit__field input:focus { border-color: var(--ochre); outline: none; }
+.fit__field input:focus { border-color: var(--navy); outline: none; }
 .fit__out { margin-top: 1.25rem; font-size: var(--t-small); }
 .fit__verdict { font-weight: 700; display: block; margin-bottom: 0.35rem; }
-.fit__plan { margin-top: 1.25rem; background: var(--soil); border: 1px solid var(--line); }
-.on-bone .fit__plan { background: var(--bone); border-color: var(--line-ink); }
+.fit__plan { margin-top: 1.25rem; background: #fff; border: 1px solid var(--line); }
 
 /* ==========================================================================
    delivery widget
    ========================================================================== */
-.delivery { border: 1px solid var(--line); padding: clamp(1.4rem, 3vw, 2rem); background: var(--soil-up); }
-.on-bone .delivery { border-color: var(--line-ink); background: oklch(0.90 0.010 84); }
+.delivery { border: 1px solid var(--line); padding: clamp(1.4rem, 3vw, 2rem); background: var(--surface-2); }
 .delivery__head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.1rem; }
-.delivery__head svg { width: 24px; height: 24px; stroke: var(--ochre); fill: none; stroke-width: 1.5;
+.delivery__head svg { width: 24px; height: 24px; stroke: var(--navy); fill: none; stroke-width: 1.5;
                       stroke-linecap: round; stroke-linejoin: round; }
 .delivery__head h4 { font-size: var(--t-h3); }
 .delivery__form { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 .delivery__form input {
-  flex: 1 1 9rem; padding: 0.9em 1em; background: var(--soil);
-  border: 1px solid var(--line); color: var(--bone); text-transform: uppercase;
+  flex: 1 1 9rem; padding: 0.9em 1em; background: #fff;
+  border: 1px solid var(--line); color: var(--ink); text-transform: uppercase;
   letter-spacing: 0.06em;
 }
-.on-bone .delivery__form input { background: var(--bone); border-color: var(--line-ink); color: var(--ink); }
-.delivery__form input:focus { border-color: var(--ochre); outline: none; }
-.delivery__form input::placeholder { color: var(--bone-mute); }
-.on-bone .delivery__form input::placeholder { color: var(--ink-mute); }
+.delivery__form input:focus { border-color: var(--navy); outline: none; }
+.delivery__form input::placeholder { color: var(--ink-mute); }
 .delivery__out { margin-top: 1rem; font-size: var(--t-small); min-height: 1.5em; }
-.delivery__out b { color: var(--ochre); }
-.on-bone .delivery__out b { color: var(--ink); }
-.delivery__note { margin-top: 0.9rem; font-size: var(--t-micro); color: var(--bone-mute); line-height: 1.5; }
-.on-bone .delivery__note { color: var(--ink-mute); }
+.delivery__out b { color: var(--navy); }
+.delivery__note { margin-top: 0.9rem; font-size: var(--t-micro); color: var(--ink-mute); line-height: 1.5; }
 
 /* ==========================================================================
    tables
@@ -360,19 +335,16 @@
 .tablewrap { overflow-x: auto; }
 .ctable { width: 100%; border-collapse: collapse; font-size: var(--t-small); min-width: 640px; }
 .ctable th, .ctable td { padding: 0.9rem 1rem; text-align: left; border-bottom: 1px solid var(--line-soft); }
-.on-bone .ctable th, .on-bone .ctable td { border-bottom-color: var(--line-ink); }
-.ctable th { font-size: var(--t-micro); font-weight: 700; color: var(--bone-mute); letter-spacing: 0.06em; }
-.on-bone .ctable th { color: var(--ink-mute); }
+.ctable th { font-size: var(--t-micro); font-weight: 700; color: var(--ink-mute); letter-spacing: 0.06em; }
 .ctable td.num { font-variant-numeric: tabular-nums; text-align: right; }
-.ctable tr:hover td { background: var(--soil-up); }
-.on-bone .ctable tr:hover td { background: oklch(0.90 0.010 84); }
+.ctable tr:hover td { background: var(--surface-2); }
 
 /* ==========================================================================
    quote
    ========================================================================== */
 .quote { text-align: center; }
 .stars { display: flex; justify-content: center; gap: 0.25rem; margin-bottom: 1.5rem; }
-.stars svg { width: 18px; height: 18px; fill: var(--ochre); }
+.stars svg { width: 18px; height: 18px; fill: var(--accent-deep); }
 .quote blockquote {
   font-family: var(--display); font-weight: 800;
   font-variation-settings: "wdth" 106, "opsz" 40;
@@ -383,12 +355,10 @@
    notes — the honest labels on demo values
    ========================================================================== */
 .note {
-  font-size: var(--t-micro); color: var(--bone-mute); line-height: 1.6;
+  font-size: var(--t-micro); color: var(--ink-mute); line-height: 1.6;
   border-left: 0; padding-left: 0;
 }
-.on-bone .note { color: var(--ink-mute); }
-.note b, .note strong { color: var(--bone-dim); font-weight: 600; }
-.on-bone .note b, .on-bone .note strong { color: var(--ink-dim); }
+.note b, .note strong { color: var(--ink-dim); font-weight: 600; }
 
 /* ==========================================================================
    before / after
@@ -397,22 +367,20 @@
 @media (min-width: 800px) { .ba { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .ba__side { border: 1px solid var(--line); padding: clamp(1.25rem, 3vw, 2rem); }
 .ba__tag { font-size: var(--t-micro); font-weight: 700; letter-spacing: 0.06em; margin-bottom: 1rem; display: block; }
-.ba__side--old .ba__tag { color: var(--bone-mute); }
-.ba__side--new { border-color: var(--ochre); }
-.ba__side--new .ba__tag { color: var(--ochre); }
+.ba__side--old .ba__tag { color: var(--ink-mute); }
+.ba__side--new { border-color: var(--navy); }
+.ba__side--new .ba__tag { color: var(--navy); }
 
 /* ==========================================================================
    signup
    ========================================================================== */
 .signup { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 .signup input {
-  flex: 1 1 12rem; padding: 0.95em 1.1em; background: transparent;
-  border: 1px solid var(--line); color: var(--bone);
+  flex: 1 1 12rem; padding: 0.95em 1.1em; background: #fff;
+  border: 1px solid var(--line); color: var(--ink);
 }
-.signup input:focus { border-color: var(--ochre); outline: none; }
-.signup input::placeholder { color: var(--bone-mute); }
-.on-bone .signup input { border-color: var(--line-ink); color: var(--ink); }
-.on-bone .signup input::placeholder { color: var(--ink-mute); }
+.signup input:focus { border-color: var(--navy); outline: none; }
+.signup input::placeholder { color: var(--ink-mute); }
 
 /* ==========================================================================
    index — rooms as rows, photograph follows the cursor
@@ -431,15 +399,15 @@
   display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center; gap: clamp(1rem, 3vw, 2.5rem);
   padding-block: clamp(1.1rem, 2.6vw, 2rem);
-  color: var(--bone-dim); transition: color 0.4s var(--ease);
+  color: var(--ink-dim); transition: color 0.4s var(--ease);
 }
-.index__row a:hover, .index__row a:focus-visible { color: var(--bone); }
+.index__row a:hover, .index__row a:focus-visible { color: var(--ink); }
 
 .index__n {
-  font-size: var(--t-micro); font-weight: 600; color: var(--bone-mute);
+  font-size: var(--t-micro); font-weight: 600; color: var(--ink-mute);
   font-variant-numeric: tabular-nums; transition: color 0.4s var(--ease);
 }
-.index__row a:hover .index__n { color: var(--ochre); }
+.index__row a:hover .index__n { color: var(--navy); }
 
 .index__name {
   font-family: var(--display); font-weight: 800;
@@ -449,9 +417,9 @@
 }
 .index__row a:hover .index__name { transform: translateX(clamp(10px, 2vw, 28px)); }
 
-.index__meta { font-size: var(--t-small); color: var(--bone-mute); text-align: right;
+.index__meta { font-size: var(--t-small); color: var(--ink-mute); text-align: right;
                line-height: 1.4; max-width: 15rem; }
-.index__meta b { display: block; color: var(--bone-dim); font-weight: 600; }
+.index__meta b { display: block; color: var(--ink-dim); font-weight: 600; }
 
 /* The travelling photograph. Fixed, so the section cannot clip it, and driven
    by transform only. */
@@ -487,10 +455,115 @@
    ========================================================================== */
 .assure svg, .icon {
   width: 18px; height: 18px; flex: 0 0 auto;
-  fill: none; stroke: var(--ochre); stroke-width: 2;
+  fill: none; stroke: var(--navy); stroke-width: 2;
   stroke-linecap: round; stroke-linejoin: round;
 }
 .assure { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: 0.65rem; }
 .assure li { display: flex; align-items: center; gap: 0.7rem; font-size: var(--t-small);
-             color: var(--bone-dim); }
-.on-bone .assure li { color: var(--ink-dim); }
+             color: var(--ink-dim); }
+
+
+/* ==========================================================================
+   cardgrid — cards turn sideways when the column count reaches one
+   --------------------------------------------------------------------------
+   A 4:3 photograph at full phone width is roughly 280px of image per product.
+   Across twelve mattresses that is a scroll with two items visible at a time
+   and no way to compare them, which is the same problem the page exists to
+   fix, moved from the catalogue to the layout.
+
+   Below the single-column breakpoint the card rotates: a square thumbnail on
+   the left, everything else on the right. Each row costs about 130px, so five
+   or six models are on screen together and the firmness and height sit next to
+   each other where they can actually be read against one another.
+   ========================================================================== */
+@media (max-width: 620px) {
+  .cardgrid { gap: 0; }
+
+  .cardgrid .card {
+    display: grid;
+    grid-template-columns: 34% minmax(0, 1fr);
+    gap: clamp(0.9rem, 4vw, 1.25rem);
+    align-items: center;
+    padding-block: 1.1rem;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .cardgrid .card:first-child { border-top: 1px solid var(--line-soft); }
+  .on-tint .cardgrid .card,
+  .on-tint .cardgrid .card:first-child { border-color: var(--line); }
+
+  /* Square rather than 4:3: a mattress photographed three-quarters on fills a
+     square better, and it keeps the row height honest. */
+  .cardgrid .card .media { aspect-ratio: 1 / 1; }
+
+  .cardgrid .card__body {
+    padding-top: 0;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.15rem;
+  }
+  .cardgrid .card__name { font-size: 1.05rem; }
+  .cardgrid .card__price {
+    grid-column: 1; grid-row: auto;
+    justify-self: start; text-align: left;
+    margin-top: 0.35rem; font-size: 1rem;
+  }
+  .cardgrid .card__from { display: inline; margin-left: 0.4rem; }
+
+  /* The long descriptive line is the first thing to go: at this width it is
+     three lines of wrap that push the next product off screen. */
+  .cardgrid .card__body > .card__meta:last-child { display: none; }
+}
+
+
+/* ==========================================================================
+   inside a navy band
+   --------------------------------------------------------------------------
+   .on-navy is the one place the brand colour floods a whole section, so every
+   component that normally sits on white needs its type and hairlines lifted.
+   ========================================================================== */
+.on-navy .shead p,
+.on-navy .split__text p,
+.on-navy .pin__step p,
+.on-navy .feature__text p { color: var(--on-dark-dim); }
+.on-navy .stat__l,
+.on-navy .assure li { color: var(--on-dark-dim); }
+.on-navy .crumbs, .on-navy .crumbs a,
+.on-navy .card__meta, .on-navy .plate-card__meta,
+.on-navy .note, .on-navy .speclist .k,
+.on-navy .fgroup__label, .on-navy .index__meta,
+.on-navy .strip__meta { color: var(--on-dark-mute); }
+.on-navy .note b, .on-navy .note strong { color: var(--on-dark-dim); }
+.on-navy .speclist li,
+.on-navy .pin__step,
+.on-navy .index__row,
+.on-navy .index__row:last-child { border-color: var(--line-dk-soft); }
+.on-navy .rule { background: var(--line-dk); }
+.on-navy .chip, .on-navy .opt { border-color: var(--line-dk); color: var(--on-dark-dim); }
+.on-navy .opt:hover { border-color: var(--on-dark); color: var(--on-dark); }
+.on-navy .opt.is-on { background: var(--accent); border-color: var(--accent); color: var(--navy-deep); }
+.on-navy .media, .on-navy .card .media { background: var(--navy); }
+.on-navy .index__name, .on-navy .card__name, .on-navy .plate-card__name { color: var(--on-dark); }
+.on-navy .index__row a { color: var(--on-dark-dim); }
+.on-navy .index__row a:hover { color: var(--on-dark); }
+.on-navy .index__meta b { color: var(--on-dark-dim); }
+.on-navy .delivery { background: oklch(1 0 0 / 0.06); border-color: var(--line-dk); }
+.on-navy .delivery__form input,
+.on-navy .signup input { background: oklch(1 0 0 / 0.08); border-color: var(--line-dk); color: var(--on-dark); }
+.on-navy .delivery__form input::placeholder,
+.on-navy .signup input::placeholder { color: var(--on-dark-mute); }
+.on-navy .delivery__note { color: var(--on-dark-mute); }
+.on-navy .ctable th { color: var(--on-dark-mute); }
+.on-navy .ctable th, .on-navy .ctable td { border-bottom-color: var(--line-dk-soft); }
+.on-navy .ctable tr:hover td { background: oklch(1 0 0 / 0.05); }
+
+/* Prices are navy on the page and amber inside a navy band — amber type on
+   white measures 2.7:1 and is reserved for fills and dark grounds. */
+.on-navy .card__price, .on-navy .plate-card__price, .on-navy .feature__price,
+.on-navy .pdp__price, .on-navy .stat__n, .on-navy .strip__price,
+.on-navy .delivery__out b, .on-navy .pin__step .num,
+.on-navy .pdp__eyebrow { color: var(--accent); }
+.on-navy .assure svg, .on-navy .icon, .on-navy .delivery__head svg { stroke: var(--accent); }
+.on-navy .index__row a:hover .index__n { color: var(--accent); }
+.film .btn { --bg: var(--accent); --bd: var(--accent); --fg: var(--navy-deep); }
+.film .btn:hover { --bg: #fff; --bd: #fff; }
+.film .btn--line { --bg: transparent; --bd: var(--line-dk); --fg: var(--on-dark); }
+.film .btn--line:hover { --bg: #fff; --bd: #fff; --fg: var(--navy-deep); }

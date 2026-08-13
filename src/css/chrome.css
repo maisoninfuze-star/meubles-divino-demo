@@ -16,7 +16,7 @@
 .topline.is-over .topline__brand,
 .topline.is-over .topline__right { text-shadow: 0 1px 14px oklch(0.232 0.062 267 / 0.8); }
 .topline.is-over .langs button { color: oklch(0.97 0.005 267); }
-.topline.is-over .langs button.is-on { color: var(--accent); }
+.topline.is-over .langs button.is-on { color: var(--sky); }
 .topline.is-over .topline__call { color: oklch(0.95 0.008 267); }
 .topline .langs button { color: var(--ink-mute); }
 .topline .langs button.is-on { color: var(--navy); }
@@ -35,11 +35,12 @@
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
 }
 
-.topline__brand { display: flex; align-items: center; gap: 0.7rem; color: var(--navy); }
+.topline__brand { display: flex; align-items: center; gap: 0.7rem; color: var(--navy);
+  min-height: 44px; }
 .topline.is-over .topline__brand { color: var(--on-dark); }
 .topline__brand svg { width: 40px; height: auto; flex: 0 0 auto; }
 .topline__brand .tb__panel { fill: var(--navy); }
-.topline.is-over .topline__brand .tb__panel { fill: var(--accent); }
+.topline.is-over .topline__brand .tb__panel { fill: #fff; }
 .topline__brand span {
   font-family: var(--display); font-weight: 800;
   font-variation-settings: "wdth" 108, "opsz" 14;
@@ -50,34 +51,39 @@
 
 .langs { display: flex; gap: 0.1rem; }
 .langs button {
-  padding: 0.35em 0.6em; font-size: var(--t-micro); font-weight: 600;
+  /* Sized for a thumb, not for the glyph: the label is 12px but the hit area
+     is 44px tall, which is the whole point of a language switch nobody can
+     find twice. */
+  min-height: 44px; min-width: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0 0.55em; font-size: var(--t-micro); font-weight: 600;
   letter-spacing: 0.08em; color: var(--ink-mute);
   transition: color 0.3s var(--ease);
 }
 .langs button:hover { color: var(--ink); }
-.langs button.is-on { color: var(--accent); }
+.langs button.is-on { color: var(--navy); }
 
 .topline__call {
   font-size: var(--t-small); font-weight: 600; color: var(--ink-dim);
   transition: color 0.3s var(--ease);
 }
-.topline__call:hover { color: var(--accent); }
+.topline__call:hover { color: var(--navy); }
 @media (max-width: 700px) { .topline__call { display: none; } }
 
 /* The single control. Two bars that converge on hover, then a word. */
 .menu-btn {
-  display: inline-flex; align-items: center; gap: 0.6rem;
-  padding: 0.6em 0.9em; color: inherit;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  min-height: 44px; padding: 0.5em 0.95em; color: inherit;
   font-size: var(--t-small); font-weight: 600;
   border: 1px solid currentColor; background: transparent;
   transition: border-color 0.35s var(--ease), background 0.35s var(--ease),
               color 0.35s var(--ease);
 }
-.menu-btn:hover { border-color: var(--accent); color: var(--accent); }
+.menu-btn:hover { border-color: var(--navy); color: var(--navy); }
 .topline .menu-btn { color: var(--navy); }
 .topline.is-over .menu-btn { color: var(--on-dark); }
 .topline .menu-btn:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
-.topline.is-over .menu-btn:hover { background: transparent; color: var(--accent); border-color: var(--accent); }
+.topline.is-over .menu-btn:hover { background: #fff; color: var(--navy-deep); border-color: #fff; }
 .menu-btn__bars { display: grid; gap: 4px; width: 17px; }
 .menu-btn__bars i {
   display: block; height: 1.5px; background: currentColor;
@@ -147,7 +153,7 @@
 .sitemenu__nav a span { display: inline-block; transition: transform 0.5s var(--ease); }
 .sitemenu__nav a:hover { color: var(--on-dark); }
 .sitemenu__nav a:hover span { transform: translateX(clamp(8px, 1.5vw, 20px)); }
-.sitemenu__nav a.is-active { color: var(--accent); }
+.sitemenu__nav a.is-active { color: var(--sky); }
 .sitemenu__nav em {
   font-family: var(--sans); font-style: normal; font-size: var(--t-small);
   font-weight: 500; color: var(--on-dark-mute);
@@ -173,9 +179,9 @@
 /* --------------------------------------------------------------- marquee --- */
 /* Replaces the four-cell trust strip that every Shopify theme ships with. */
 .marquee {
-  background: var(--accent); color: var(--navy-deep);
-  overflow: hidden; padding-block: 0.85rem;
-  border-block: 1px solid oklch(0.232 0.062 267 / 0.18);
+  background: var(--tint); color: var(--navy-deep);
+  overflow: hidden; padding-block: 0.9rem;
+  border-block: 1px solid oklch(0.232 0.062 267 / 0.14);
 }
 .marquee__track { display: flex; width: max-content; animation: slide 46s linear infinite; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
@@ -209,12 +215,12 @@
   font-size: clamp(2.2rem, 5.5vw, 4.5rem); line-height: 0.88;
   letter-spacing: -0.045em; color: var(--on-dark);
 }
-.foot__word em { font-style: normal; color: var(--accent); }
+.foot__word em { font-style: normal; color: var(--sky); }
 .foot h4 { font-family: var(--sans); font-size: var(--t-micro); font-weight: 700;
            letter-spacing: 0.1em; color: var(--on-dark-mute); margin-bottom: 0.9rem; }
 .foot ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
 .foot a { font-size: var(--t-small); color: var(--on-dark-dim); transition: color 0.3s var(--ease); }
-.foot a:hover { color: var(--accent); }
+.foot a:hover { color: var(--sky); }
 .foot__bottom {
   margin-top: clamp(2.5rem, 6vw, 4.5rem); padding-top: 1.5rem;
   border-top: 1px solid var(--line-dk-soft);
@@ -245,7 +251,7 @@ html.is-intro { overflow: hidden; }
 .intro__mark { width: clamp(130px, 18vw, 190px); height: auto; overflow: visible; }
 
 .intro__panel {
-  fill: var(--accent);
+  fill: #fff;
   transform-origin: 55px 99px;
   animation: introPanel 0.85s var(--ease) both;
 }
@@ -286,7 +292,7 @@ html.is-intro { overflow: hidden; }
 
 .intro__rule {
   display: block; width: clamp(60px, 8vw, 96px); height: 2px;
-  background: var(--accent); margin-top: 1.5rem;
+  background: var(--sky); margin-top: 1.5rem;
   transform: scaleX(0); animation: introRule 0.8s var(--ease) 1.45s both;
 }
 @keyframes introRule { to { transform: none; } }

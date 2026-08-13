@@ -15,7 +15,7 @@
         return '<tr>' +
           '<td class="name">' + (D.lang() === 'en' ? m.name_en : m.name_fr) + '</td>' +
           '<td class="price">' + m.live_handles.length + '</td>' +
-          '<td style="font-size:var(--t-micro);color:var(--muted)"><code>' +
+          '<td style="font-size:var(--t-micro);color:var(--ink-mute)"><code>' +
             m.live_handles.join('</code><br><code>') + '</code></td>' +
           '</tr>';
       }).join('');
@@ -26,7 +26,7 @@
           return '<tr>' +
             '<td style="font-size:var(--t-micro)"><code>' + c.handle + '</code></td>' +
             '<td>' + c.url_says + '</td>' +
-            '<td style="color:var(--brass)">' + c.filed_as + '</td>' +
+            '<td style="color:var(--navy)">' + c.filed_as + '</td>' +
             '</tr>';
         }).join('')
       : '<tr><td colspan="3">' + D.t('Aucun', 'None') + '</td></tr>';

@@ -35,7 +35,7 @@
 @media (min-width: 900px) { .film__body .wrap { grid-template-columns: minmax(0, 1fr) auto; } }
 
 .film__title { color: var(--on-dark); max-width: 13em; }
-.film__title i { font-style: normal; color: var(--accent); }
+.film__title i { font-style: normal; color: var(--sky); }
 
 .film__aside { max-width: 26rem; }
 .film__aside p { color: var(--on-dark-dim); font-size: var(--t-small); line-height: 1.6; }
@@ -50,7 +50,7 @@
 
 .crumbs { font-size: var(--t-micro); color: var(--ink-mute); margin-bottom: 1.5rem; }
 .crumbs a { color: var(--ink-mute); }
-.crumbs a:hover { color: var(--accent); }
+.crumbs a:hover { color: var(--navy); }
 
 /* ==========================================================================
    section head
@@ -69,7 +69,7 @@
   font-size: clamp(1.6rem, 3.4vw, 2.9rem); line-height: 1.06;
   letter-spacing: -0.035em; max-width: 18em; text-wrap: pretty;
 }
-.statement i { font-style: normal; color: var(--accent); }
+.statement i { font-style: normal; color: var(--navy); }
 
 /* ==========================================================================
    plates — the product on a field of pigment
@@ -332,8 +332,40 @@
 /* ==========================================================================
    tables
    ========================================================================== */
-.tablewrap { overflow-x: auto; }
-.ctable { width: 100%; border-collapse: collapse; font-size: var(--t-small); min-width: 640px; }
+.tablewrap {
+  overflow-x: auto;
+  min-width: 0;          /* a grid or flex parent would otherwise refuse to shrink it */
+  /* The audit tables carry full Shopify handles, which are wide on purpose —
+     the point is that they read `memory-copy-copy-copy`. They scroll inside
+     their own box rather than pushing the page sideways. */
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  max-width: 100%;
+}
+.ctable { width: 100%; border-collapse: collapse; font-size: var(--t-small); }
+/* The floor is what keeps columns readable on a laptop, but on a phone it is
+   what was pushing the page sideways. Now that the handles wrap, the table can
+   simply fit. */
+@media (min-width: 620px) {
+  .tablewrap table, .ctable { min-width: 560px; }
+}
+@media (max-width: 619px) {
+  .ctable th, .ctable td { padding: 0.7rem 0.5rem; }
+  .ctable th:first-child, .ctable td:first-child { padding-left: 0; }
+  .ctable th:last-child, .ctable td:last-child { padding-right: 0; }
+}
+
+/* The handles are the evidence — `brick-copy-copy-copy-copy` is the finding,
+   not decoration — but they are single unbreakable tokens ~630px long, and a
+   token that cannot break sets a min-content floor that every ancestor has to
+   honour. On a phone that floor was making the whole page 680px wide. Let them
+   break mid-token instead. */
+.ctable code, .findings code, code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
 .ctable th, .ctable td { padding: 0.9rem 1rem; text-align: left; border-bottom: 1px solid var(--line-soft); }
 .ctable th { font-size: var(--t-micro); font-weight: 700; color: var(--ink-mute); letter-spacing: 0.06em; }
 .ctable td.num { font-variant-numeric: tabular-nums; text-align: right; }
@@ -344,7 +376,7 @@
    ========================================================================== */
 .quote { text-align: center; }
 .stars { display: flex; justify-content: center; gap: 0.25rem; margin-bottom: 1.5rem; }
-.stars svg { width: 18px; height: 18px; fill: var(--accent-deep); }
+.stars svg { width: 18px; height: 18px; fill: var(--navy); }
 .quote blockquote {
   font-family: var(--display); font-weight: 800;
   font-variation-settings: "wdth" 106, "opsz" 40;
@@ -539,7 +571,7 @@
 .on-navy .rule { background: var(--line-dk); }
 .on-navy .chip, .on-navy .opt { border-color: var(--line-dk); color: var(--on-dark-dim); }
 .on-navy .opt:hover { border-color: var(--on-dark); color: var(--on-dark); }
-.on-navy .opt.is-on { background: var(--accent); border-color: var(--accent); color: var(--navy-deep); }
+.on-navy .opt.is-on { background: #fff; border-color: #fff; color: var(--navy-deep); }
 .on-navy .media, .on-navy .card .media { background: var(--navy); }
 .on-navy .index__name, .on-navy .card__name, .on-navy .plate-card__name { color: var(--on-dark); }
 .on-navy .index__row a { color: var(--on-dark-dim); }
@@ -560,10 +592,98 @@
 .on-navy .card__price, .on-navy .plate-card__price, .on-navy .feature__price,
 .on-navy .pdp__price, .on-navy .stat__n, .on-navy .strip__price,
 .on-navy .delivery__out b, .on-navy .pin__step .num,
-.on-navy .pdp__eyebrow { color: var(--accent); }
-.on-navy .assure svg, .on-navy .icon, .on-navy .delivery__head svg { stroke: var(--accent); }
-.on-navy .index__row a:hover .index__n { color: var(--accent); }
-.film .btn { --bg: var(--accent); --bd: var(--accent); --fg: var(--navy-deep); }
-.film .btn:hover { --bg: #fff; --bd: #fff; }
+.on-navy .pdp__eyebrow { color: var(--sky); }
+.on-navy .assure svg, .on-navy .icon, .on-navy .delivery__head svg { stroke: var(--sky); }
+.on-navy .index__row a:hover .index__n { color: var(--sky); }
+.film .btn { --bg: #fff; --bd: #fff; --fg: var(--navy-deep); }
+.film .btn:hover { --bg: var(--sky); --bd: var(--sky); }
 .film .btn--line { --bg: transparent; --bd: var(--line-dk); --fg: var(--on-dark); }
 .film .btn--line:hover { --bg: #fff; --bd: #fff; --fg: var(--navy-deep); }
+
+/* ==========================================================================
+   components the stylesheet rewrite dropped
+   --------------------------------------------------------------------------
+   Rewriting site.css against the new tokens silently took these with it, and an
+   undefined class does not error — it just renders as an unstyled block. The
+   bedroom picker was the visible one: `.piece` is a button laid out as a row,
+   so without its rules the thumbnail went full width and the name, spec and
+   price ran together on one line.
+   ========================================================================== */
+
+/* ------------------------------------------------- bedroom set builder --- */
+.builder { display: grid; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+@media (min-width: 900px) { .builder { grid-template-columns: minmax(0, 1fr) minmax(0, 0.72fr); } }
+
+.piece {
+  width: 100%; display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) auto;
+  align-items: center; gap: 0.9rem;
+  padding: 0.7rem; margin-bottom: 0.5rem; text-align: left;
+  border: 1px solid var(--line); background: transparent;
+  transition: border-color 0.3s var(--ease), background 0.3s var(--ease);
+}
+.piece:hover:not([disabled]) { border-color: var(--navy); }
+.piece.is-on { border-color: var(--navy); background: var(--tint); }
+.piece[disabled] { opacity: 1; cursor: default; background: var(--surface-2); }
+.piece__img { width: 64px; height: 64px; object-fit: cover; }
+.piece__name { display: block; font-weight: 600; font-size: var(--t-small); line-height: 1.25; }
+.piece__sub { display: block; font-size: var(--t-micro); color: var(--ink-mute); margin-top: 0.15rem; }
+.piece__price { font-size: var(--t-small); font-weight: 700; color: var(--navy);
+                font-variant-numeric: tabular-nums; white-space: nowrap; }
+.piece__tick { width: 18px; height: 18px; flex: 0 0 auto; fill: none;
+               stroke: var(--navy); stroke-width: 2.5; stroke-linecap: round;
+               stroke-linejoin: round; opacity: 0; transition: opacity 0.25s var(--ease); }
+.piece.is-on .piece__tick { opacity: 1; }
+
+/* running total */
+.total { border: 1px solid var(--line); padding: clamp(1.25rem, 3vw, 1.75rem); background: var(--surface-2); }
+@media (min-width: 900px) { .total { position: sticky; top: 12vh; } }
+.total__row { display: flex; justify-content: space-between; gap: 1rem;
+              padding: 0.55rem 0; font-size: var(--t-small);
+              border-bottom: 1px solid var(--line-soft); }
+.total__row--sum { border-bottom: 0; border-top: 1px solid var(--line);
+                   margin-top: 0.5rem; padding-top: 0.9rem;
+                   font-family: var(--display); font-weight: 800;
+                   font-variation-settings: "wdth" 108, "opsz" 24;
+                   font-size: 1.35rem; letter-spacing: -0.02em; }
+.total__save { color: var(--navy); font-weight: 600; }
+
+/* --------------------------------------------------------- filter bar --- */
+.filters { margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+.fcount { font-size: var(--t-small); color: var(--ink-mute); margin-bottom: 1rem; }
+.feel { display: block; font-size: var(--t-micro); color: var(--ink-mute); margin-top: 0.35rem; }
+.on-navy .feel, .on-navy .fcount { color: var(--on-dark-mute); }
+
+/* ---------------------------------------------------------- fit tool --- */
+.fit__intro { font-size: var(--t-small); color: var(--ink-dim); margin-bottom: 1rem; }
+.fit__inputs { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+/* ------------------------------------------------------------- misc --- */
+.serif { font-family: var(--display); font-weight: 800;
+         font-variation-settings: "wdth" 108, "opsz" 32; letter-spacing: -0.025em; }
+.stat { display: block; }
+.media--film { aspect-ratio: 16 / 10; }
+.split--rev .split__text { order: -1; }
+.foot__blurb { color: var(--on-dark-dim); }
+.foot__legal { color: var(--on-dark-mute); }
+.menu-btn__word { line-height: 1; }
+.strip__name { margin-top: 0.8rem; font-family: var(--display); font-weight: 800;
+               font-variation-settings: "wdth" 108, "opsz" 24; font-size: 1.05rem;
+               letter-spacing: -0.02em; }
+
+/* Bare `name` / `price` spans emitted by the audit and mattress renderers. */
+.name { font-weight: 600; }
+.price { font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
+.on-navy .price { color: var(--sky); }
+
+/* ------------------------------------------------------------ audit --- */
+.audit { display: grid; gap: clamp(1.25rem, 3vw, 2rem); }
+.findings { display: grid; gap: 1rem; }
+.ba__t { font-family: var(--display); font-weight: 800;
+         font-variation-settings: "wdth" 108, "opsz" 32;
+         font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.03em; }
+.ba__m { font-size: var(--t-small); color: var(--ink-dim); margin-top: 0.5rem; }
+.ba--good { border-color: var(--navy); }
+.ba__tag--bad { color: var(--ink-mute); }
+.on-navy .ba__m { color: var(--on-dark-dim); }
+.on-navy .ba__tag--bad { color: var(--on-dark-mute); }

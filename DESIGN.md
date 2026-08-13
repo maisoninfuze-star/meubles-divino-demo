@@ -45,7 +45,8 @@ brand colour.
 | `--surface-2` / `-3` | `0.958` / `0.922` | panels, inputs, image beds |
 | `--navy` | `oklch(0.398 0.108 267)` | #2C437E — headings, prices, primary buttons |
 | `--navy-deep` | `oklch(0.232 0.062 267)` | the strong bands, menu, footer, film ground |
-| `--accent` | `oklch(0.700 0.148 62)` | amber — marquee, plates, buttons on navy |
+| `--tint` | `oklch(0.905 0.034 258)` | pale blue — the marquee band and product plates |
+| `--sky` | `oklch(0.745 0.102 252)` | light blue — emphasis on navy, where navy cannot go |
 | `--ink` / `-dim` / `-mute` | `0.248` / `0.430` / `0.515` | type on the page |
 | `--on-dark` / `-dim` / `-mute` | `0.985` / `0.855` / `0.720` | type on navy |
 
@@ -61,9 +62,10 @@ Two rules keep it from drifting back into the live store's look:
   a permanent header bar, where it becomes wallpaper. Here it arrives in whole
   bands — the plates section, the menu, the footer — and the white between them
   is what makes it land.
-- **Amber never sets type on white.** It measures 2.7:1 there. Prices and
-  headings on the page are navy; amber is for fills, and for type on navy where
-  it reaches 6.1:1.
+- **There is no second hue.** A warm accent was tried and removed. Emphasis is
+  value inside the one blue: navy on white, `--sky` on navy, `--tint` for the
+  fields a warm colour used to hold. Monochrome needs fewer rules and cannot
+  drift off-brand.
 
 Neutrals are tinted toward the navy's own hue (267) rather than toward warm,
 which keeps the page out of the cream-and-beige register without going cold. No

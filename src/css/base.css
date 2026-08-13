@@ -31,11 +31,12 @@
   --ink-dim:    oklch(0.430 0.038 267);
   --ink-mute:   oklch(0.515 0.032 267);  /* 4.5:1 on surface-2, where placeholders sit */
 
-  /* Amber only ever appears on a dark ground or as a fill. As type on white it
-     measures 2.7:1, so prices on the page are navy and amber is what the navy
-     bands, the marquee and the buttons use. */
-  --accent:     oklch(0.700 0.148 62);
-  --accent-deep:oklch(0.590 0.140 55);
+  /* No second hue. Emphasis comes from value inside the one blue: --tint is a
+     pale field for plates and the marquee, --sky is the light blue that does on
+     navy what navy does on white. A warm accent was tried and removed — the
+     brand is navy, and a monochrome system holds together with fewer rules. */
+  --tint:       oklch(0.905 0.034 258);
+  --sky:        oklch(0.745 0.102 252);
 
   /* Type sitting on navy or on a photograph. */
   --on-dark:      oklch(0.985 0.003 267);
@@ -110,7 +111,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 button { background: none; border: 0; cursor: pointer; }
 a { color: inherit; text-decoration: none; }
 
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+.on-navy :focus-visible, .film :focus-visible, .sitemenu :focus-visible,
+.foot :focus-visible { outline-color: var(--sky); }
 ::selection { background: var(--navy); color: #fff; }
 
 /* ==========================================================================
@@ -157,7 +160,7 @@ h3 { font-size: var(--t-h3); line-height: 1.12; letter-spacing: -0.02em; }
 .on-navy .mute { color: var(--on-dark-mute); }
 .tnum { font-variant-numeric: tabular-nums; }
 .och  { color: var(--navy); }
-.on-navy .och { color: var(--accent); }
+.on-navy .och { color: var(--sky); }
 
 /* ==========================================================================
    layout
@@ -194,8 +197,8 @@ h3 { font-size: var(--t-h3); line-height: 1.12; letter-spacing: -0.02em; }
 /* ==========================================================================
    buttons
    --------------------------------------------------------------------------
-   Squared, not pill. Ochre is the primary because the accent should be doing
-   the asking; bone and outline are for everything secondary.
+   Squared, not pill. Navy is the primary; white and outline carry everything
+   secondary, and on a navy ground the roles swap.
    ========================================================================== */
 .btn {
   --bg: var(--navy);
@@ -214,10 +217,10 @@ h3 { font-size: var(--t-h3); line-height: 1.12; letter-spacing: -0.02em; }
 .btn:hover { --bg: var(--navy-deep); --bd: var(--navy-deep); }
 .btn:active { transform: translateY(1px); }
 
-/* The money button: amber against navy type, used for add-to-cart and the
-   single primary action on a page. */
-.btn--accent { --bg: var(--accent); --bd: var(--accent); --fg: var(--navy-deep); }
-.btn--accent:hover { --bg: var(--navy); --bd: var(--navy); --fg: #fff; }
+
+/* For use on navy or on a photograph: white fill, navy type. */
+.btn--light { --bg: #fff; --bd: #fff; --fg: var(--navy-deep); }
+.btn--light:hover { --bg: var(--sky); --bd: var(--sky); }
 
 .btn--line { --bg: transparent; --bd: var(--line); --fg: var(--ink); }
 .btn--line:hover { --bg: var(--ink); --bd: var(--ink); --fg: #fff; }
@@ -225,10 +228,6 @@ h3 { font-size: var(--t-h3); line-height: 1.12; letter-spacing: -0.02em; }
 .on-navy .btn--line { --bd: var(--line-dk); --fg: var(--on-dark); }
 .on-navy .btn--line:hover { --bg: #fff; --bd: #fff; --fg: var(--navy-deep); }
 
-/* The money button: amber against navy type, used for add-to-cart and the
-   single primary action on a page. */
-.btn--accent { --bg: var(--accent); --bd: var(--accent); --fg: var(--navy-deep); }
-.btn--accent:hover { --bg: var(--navy); --bd: var(--navy); --fg: #fff; }
 
 .btn--block { width: 100%; }
 .btn--lg { padding: 1.2em 2.6em; font-size: var(--t-body); }
@@ -241,7 +240,8 @@ h3 { font-size: var(--t-h3); line-height: 1.12; letter-spacing: -0.02em; }
   background-size: 100% 1px; background-repeat: no-repeat; background-position: 0 100%;
   transition: background-size 0.5s var(--ease), color 0.3s var(--ease);
 }
-.link:hover { background-size: 0% 1px; color: var(--accent); }
+.link:hover { background-size: 0% 1px; color: var(--navy); }
+.on-navy .link:hover, .foot .link:hover { color: var(--sky); }
 
 /* ==========================================================================
    media
@@ -259,9 +259,8 @@ a:hover .media--zoom img { transform: scale(1.04); }
    plates — product on a field of pigment
    ========================================================================== */
 .plate { position: relative; display: grid; place-items: center; overflow: hidden; }
-.plate--accent { background: var(--accent); color: var(--navy-deep); }
+.plate--tint  { background: var(--tint); color: var(--navy-deep); }
 .plate--navy  { background: var(--navy); color: var(--on-dark); }
-.plate--tint  { background: var(--surface-2); color: var(--ink); }
 
 /* ==========================================================================
    badges

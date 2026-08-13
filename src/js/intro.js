@@ -38,6 +38,7 @@
     '</svg>';
 
   var el = document.createElement('div');
+  el.style.color = 'var(--bone)';
   el.className = 'intro';
   el.setAttribute('aria-hidden', 'true');
   el.innerHTML =

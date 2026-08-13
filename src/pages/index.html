@@ -11,7 +11,7 @@ js:    src/js/catalog.js, src/js/home.js
     <img src="src/img/hero-salon-poster.jpg" alt="" aria-hidden="true">
     <video id="herofilm" muted loop playsinline preload="auto"
            poster="src/img/hero-salon-poster.jpg"
-           aria-label="Salon montréalais ensoleillé avec le canapé Monroe">
+           aria-label="Salon montréalais ensoleillé, canapé Monroe">
       <source src="src/video/hero-salon.webm" type="video/webm">
       <source src="src/video/hero-salon.mp4" type="video/mp4">
     </video>
@@ -20,192 +20,256 @@ js:    src/js/catalog.js, src/js/home.js
 
   <div class="film__body">
     <div class="wrap">
-      <h1 class="film__title"
-          data-fr="Meublez la pièce,<br><em>pas le panier.</em>"
-          data-en="Furnish the room,<br><em>not the cart.</em>"></h1>
-      <div class="film__meta">
-        <strong data-fr="Meubles et matelas · Ahuntsic, Montréal"
-                data-en="Furniture &amp; mattresses · Ahuntsic, Montreal"></strong>
-        <span data-fr="Canapés, chambres complètes et matelas en stock. Livrés et montés sur l’île dès cette semaine."
-              data-en="Sofas, complete bedrooms and mattresses in stock. Delivered and assembled on the island this week."></span>
+      <h1 class="mega film__title"
+          data-fr="La pièce au complet.<br><i>Livrée mardi.</i>"
+          data-en="The whole room.<br><i>Delivered Tuesday.</i>"></h1>
+      <div class="film__aside">
+        <p data-fr="Meubles et matelas à Ahuntsic. On garde le stock sur place, on livre avec notre camion, et c’est le propriétaire qui répond quand vous appelez."
+           data-en="Furniture and mattresses in Ahuntsic. We keep the stock on site, we deliver in our own truck, and the owner picks up when you call."></p>
+        <div class="row">
+          <a class="btn" href="matelas.html" data-fr="Voir les matelas" data-en="See the mattresses"></a>
+          <a class="btn btn--line" href="livraison.html" data-fr="Livraison" data-en="Delivery"></a>
+        </div>
       </div>
     </div>
   </div>
-  <span class="film__cue" aria-hidden="true"></span>
 </section>
 
-<section class="trust">
+<!-- The four-cell trust strip every Shopify theme ships with, replaced. -->
+<div class="marquee" aria-label="Nos engagements">
+  <div class="marquee__track">
+    <div class="marquee__group">
+      <span data-fr="Livraison gratuite dès 249 $" data-en="Free delivery over $249"></span>
+      <span data-fr="Montage inclus" data-en="Assembly included"></span>
+      <span data-fr="Garantie 2 ans" data-en="2-year warranty"></span>
+      <span data-fr="On égalise les prix" data-en="We match any price"></span>
+      <span data-fr="Financement en plusieurs versements" data-en="Pay in instalments"></span>
+      <span data-fr="Reprise de l’ancien matelas" data-en="Old mattress taken away"></span>
+    </div>
+    <div class="marquee__group" aria-hidden="true">
+      <span data-fr="Livraison gratuite dès 249 $" data-en="Free delivery over $249"></span>
+      <span data-fr="Montage inclus" data-en="Assembly included"></span>
+      <span data-fr="Garantie 2 ans" data-en="2-year warranty"></span>
+      <span data-fr="On égalise les prix" data-en="We match any price"></span>
+      <span data-fr="Financement en plusieurs versements" data-en="Pay in instalments"></span>
+      <span data-fr="Reprise de l’ancien matelas" data-en="Old mattress taken away"></span>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================ rooms -->
+<section class="section index" data-index id="rooms">
   <div class="wrap">
-    <ul>
-      <li>
-        <strong data-fr="Livraison gratuite dès 249&nbsp;$" data-en="Free delivery over&nbsp;$249"></strong>
-        <span data-fr="Partout sur l’île de Montréal" data-en="Anywhere on the island"></span>
+    <div class="shead shead--split">
+      <h2 data-fr="Quatre pièces.<br>Quatre budgets." data-en="Four rooms.<br>Four budgets."></h2>
+      <p data-fr="Chacune se meuble d’un coup, et arrive d’un coup. Pas trois livraisons, pas trois congés à prendre."
+         data-en="Each one furnished in a single go, and delivered in a single go. Not three deliveries, not three days off work."></p>
+    </div>
+
+    <ul class="index__list">
+      <li class="index__row">
+        <a href="monroe.html" data-peek-src="src/img/monroe-room.jpg">
+          <span class="index__n">34</span>
+          <span class="index__name" data-fr="Salon" data-en="Living room"></span>
+          <span class="index__meta">
+            <b data-fr="à partir de 330 $" data-en="from $330"></b>
+            <span data-fr="Canapés, sectionnels, inclinables" data-en="Sofas, sectionals, recliners"></span>
+          </span>
+          <span class="index__thumb"><img src="src/img/monroe-room.jpg" alt="" loading="lazy" width="1184" height="888"></span>
+        </a>
       </li>
-      <li>
-        <strong data-fr="Montage inclus" data-en="Assembly included"></strong>
-        <span data-fr="Monté dans la pièce, pas dans l’entrée" data-en="Built in the room, not the hallway"></span>
+      <li class="index__row">
+        <a href="chambre.html" data-peek-src="src/img/ember-room.jpg">
+          <span class="index__n">31</span>
+          <span class="index__name" data-fr="Chambre" data-en="Bedroom"></span>
+          <span class="index__meta">
+            <b data-fr="ensembles dès 1 050 $" data-en="sets from $1,050"></b>
+            <span data-fr="Lit, commode, miroir, chevets" data-en="Bed, dresser, mirror, nightstands"></span>
+          </span>
+          <span class="index__thumb"><img src="src/img/ember-room.jpg" alt="" loading="lazy" width="1184" height="888"></span>
+        </a>
       </li>
-      <li>
-        <strong data-fr="Garantie 2 ans" data-en="2-year warranty"></strong>
-        <span data-fr="Sur tous nos meubles" data-en="On every piece we sell"></span>
+      <li class="index__row">
+        <a href="index.html#salle-a-manger" id="salle-a-manger" data-peek-src="src/img/room-manger.jpg">
+          <span class="index__n">34</span>
+          <span class="index__name" data-fr="Salle à manger" data-en="Dining"></span>
+          <span class="index__meta">
+            <b data-fr="ensembles dès 549 $" data-en="sets from $549"></b>
+            <span data-fr="Tables, chaises, bancs" data-en="Tables, chairs, benches"></span>
+          </span>
+          <span class="index__thumb"><img src="src/img/room-manger.jpg" alt="" loading="lazy" width="1024" height="1280"></span>
+        </a>
       </li>
-      <li>
-        <strong data-fr="On égalise les prix" data-en="We match prices"></strong>
-        <span data-fr="Trouvé moins cher ? On s’aligne." data-en="Found it cheaper? We’ll match it."></span>
+      <li class="index__row">
+        <a href="matelas.html" data-peek-src="src/img/room-matelas.jpg">
+          <span class="index__n">13</span>
+          <span class="index__name" data-fr="Matelas" data-en="Mattresses"></span>
+          <span class="index__meta">
+            <b data-fr="dès 100 $" data-en="from $100"></b>
+            <span data-fr="Quatre formats, cinq fermetés" data-en="Four sizes, five firmnesses"></span>
+          </span>
+          <span class="index__thumb"><img src="src/img/room-matelas.jpg" alt="" loading="lazy" width="1024" height="1280"></span>
+        </a>
       </li>
     </ul>
+
+    <div class="index__peek" data-peek aria-hidden="true">
+      <img src="src/img/monroe-room.jpg" alt="" width="1184" height="888">
+    </div>
   </div>
 </section>
 
-<!-- ============================================================= statement -->
-<section class="section">
+<!-- =============================================================== plates -->
+<section class="section on-down">
   <div class="wrap">
-    <div class="grid g-2" style="gap:clamp(2rem,6vw,6rem);align-items:end">
-      <p class="statement reveal"
-         data-fr="On ne vend pas une commode. On vend la chambre, <em>livrée un mardi</em>, montée avant que vous rentriez du travail."
-         data-en="We don’t sell a dresser. We sell the bedroom, <em>delivered on a Tuesday</em>, built before you get home from work."></p>
-      <div class="reveal">
-        <p class="lead"
-           data-fr="Meuble Divino est un magasin d’Ahuntsic, pas un entrepôt. On choisit ce qu’on garde en stock, on livre avec notre propre camion, et c’est le propriétaire qui répond au téléphone."
-           data-en="Meuble Divino is a shop in Ahuntsic, not a warehouse. We choose what we stock, we deliver in our own truck, and the owner answers the phone."></p>
-        <div style="margin-top:2rem">
-          <a class="link" href="livraison.html"
-             data-fr="Comment on livre" data-en="How we deliver"></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================================================================= rooms -->
-<section class="section" id="rooms">
-  <div class="wrap">
-    <div class="chapter">
-      <p class="chapter__n">01</p>
-      <div class="chapter__t">
-        <h2 data-fr="Commencez par la pièce" data-en="Start with the room"></h2>
-        <p data-fr="Quatre pièces, quatre budgets. Chacune se meuble d’un coup — et arrive d’un coup."
-           data-en="Four rooms, four budgets. Each is furnished in one go — and arrives in one go."></p>
-      </div>
+    <div class="shead shead--split">
+      <h2 data-fr="Ce qui part le plus vite" data-en="What moves fastest"></h2>
+      <a class="link" href="matelas.html" data-fr="Tout le catalogue" data-en="The whole catalogue"></a>
     </div>
 
-    <div class="rooms" data-stagger>
-      <a class="room reveal" href="monroe.html">
-        <div class="media media--zoom">
-          <img src="src/img/monroe-room.jpg" width="1184" height="888" loading="lazy"
-               alt="Canapé Monroe gris dans un salon clair">
+    <div class="plates">
+      <a class="plate-card js-reveal" href="monroe.html">
+        <div class="plate-card__field plate--ochre">
+          <img src="src/img/plate-monroe.png" alt="Canapé Monroe, aspect cuir gris" loading="lazy" width="1200" height="800">
         </div>
-        <div class="room__label">
-          <h3 data-fr="Salon" data-en="Living room"></h3>
-          <span data-fr="Canapés · Sectionnels · Fauteuils" data-en="Sofas · Sectionals · Chairs"></span>
-        </div>
-      </a>
-
-      <a class="room reveal" href="chambre.html">
-        <div class="media media--zoom">
-          <img src="src/img/room-chambre.jpg" width="1024" height="1280" loading="lazy"
-               alt="Chambre à coucher avec lit en lin blanc">
-        </div>
-        <div class="room__label">
-          <h3 data-fr="Chambre" data-en="Bedroom"></h3>
-          <span data-fr="Ensembles · Lits · Commodes" data-en="Sets · Beds · Dressers"></span>
+        <div class="plate-card__bar">
+          <span>
+            <span class="plate-card__name">Monroe</span>
+            <span class="plate-card__meta" data-fr="Canapé 75 po · causeuse · fauteuil" data-en="75in sofa · loveseat · armchair"></span>
+          </span>
+          <span class="plate-card__price" data-price="550"></span>
         </div>
       </a>
 
-      <a class="room reveal" href="index.html#manger" id="manger">
-        <div class="media media--zoom">
-          <img src="src/img/room-manger.jpg" width="1024" height="1280" loading="lazy"
-               alt="Coin repas avec table en chêne massif">
+      <a class="plate-card js-reveal" href="matelas.html#platinum-sommeil">
+        <div class="plate-card__field plate--moss">
+          <img src="src/img/plate-platinum.png" alt="Matelas PlatinumSommeil" loading="lazy" width="1200" height="900">
         </div>
-        <div class="room__label">
-          <h3 data-fr="Salle à manger" data-en="Dining"></h3>
-          <span data-fr="Ensembles · Tables · Chaises" data-en="Sets · Tables · Chairs"></span>
+        <div class="plate-card__bar">
+          <span>
+            <span class="plate-card__name">PlatinumSommeil</span>
+            <span class="plate-card__meta" data-fr="12 po · ressorts ensachés · moyen-ferme" data-en="12in · pocket coil · medium-firm"></span>
+          </span>
+          <span class="plate-card__price" data-price="749"></span>
         </div>
       </a>
 
-      <a class="room reveal" href="matelas.html">
-        <div class="media media--zoom">
-          <img src="src/img/room-matelas.jpg" width="1024" height="1280" loading="lazy"
-               alt="Lit fait avec literie blanche">
+      <a class="plate-card js-reveal" href="matelas.html#lumina-deluxe">
+        <div class="plate-card__field plate--bone">
+          <img src="src/img/plate-lumina.png" alt="Matelas Lumina Deluxe" loading="lazy" width="1200" height="900">
         </div>
-        <div class="room__label">
-          <h3 data-fr="Matelas" data-en="Mattresses"></h3>
-          <span data-fr="13 modèles · 4 formats" data-en="13 models · 4 sizes"></span>
+        <div class="plate-card__bar">
+          <span>
+            <span class="plate-card__name">Lumina Deluxe</span>
+            <span class="plate-card__meta" data-fr="13 po · euro-top · moelleux" data-en="13in · euro-top · plush"></span>
+          </span>
+          <span class="plate-card__price" data-price="799"></span>
+        </div>
+      </a>
+
+      <a class="plate-card js-reveal" href="chambre.html">
+        <!-- Photographic rather than a cutout: this is Divino's own shot of the
+             actual Ember set, and cutting a whole room out of it would produce a
+             composite that no longer matches what ships. -->
+        <div class="plate-card__field plate-card__field--photo">
+          <img src="src/img/ember-set.jpg" alt="Ensemble de chambre Ember queen, six pièces"
+               loading="lazy" width="1248" height="832">
+        </div>
+        <div class="plate-card__bar">
+          <span>
+            <span class="plate-card__name" data-fr="Chambre Ember" data-en="Ember bedroom"></span>
+            <span class="plate-card__meta" data-fr="6 pièces · queen · livré monté" data-en="6 pieces · queen · delivered built"></span>
+          </span>
+          <span class="plate-card__price" data-price="4249"></span>
         </div>
       </a>
     </div>
   </div>
 </section>
 
-<!-- =============================================================== feature -->
-<section class="feature">
+<!-- ============================================================== feature -->
+<section class="feature on-bone">
   <div class="wrap" style="padding-right:0">
     <div class="feature__grid">
       <div class="feature__text">
-        <span class="eyebrow eyebrow--light" data-fr="Le plus vendu" data-en="Best seller"></span>
         <h2 data-fr="Monroe" data-en="Monroe"></h2>
-        <p data-fr="Aspect cuir gris qui s’essuie d’un linge humide, cadre en bois massif, ressorts ensachés sous l’assise. Trois places, causeuse ou fauteuil — le même tissu dans les trois."
-           data-en="Grey leather-look that wipes clean, solid wood frame, pocket springs under the seat. Three-seat, loveseat or armchair — the same material across all three."></p>
-        <p class="feature__price">550 $ <span data-fr="— à partir de 330 $" data-en="— from $330"></span></p>
-        <div style="margin-top:2rem;display:flex;gap:.75rem;flex-wrap:wrap">
-          <a class="btn btn--light" href="monroe.html" data-fr="Voir le canapé" data-en="View the sofa"></a>
-          <a class="btn btn--ghost" style="--fg:#fff;border-color:rgba(255,255,255,.4)" href="monroe.html#fit"
-             data-fr="Est-ce que ça rentre ?" data-en="Will it fit?"></a>
+        <p style="color:var(--ink-dim)"
+           data-fr="Aspect cuir gris qui s’essuie d’un linge humide, cadre en bois massif, ressorts ensachés sous l’assise. Le même tissu sur les trois formats, alors une causeuse ajoutée deux ans plus tard s’agence encore."
+           data-en="Grey leather-look that wipes clean with a damp cloth, solid wood frame, pocket springs under the seat. The same material across all three sizes, so a loveseat added two years later still matches."></p>
+        <p class="feature__price" style="color:var(--ink)">
+          <span data-price="550"></span>
+          <small style="color:var(--ink-mute)" data-fr="— causeuse 450 $ · fauteuil 330 $" data-en="— loveseat $450 · armchair $330"></small>
+        </p>
+        <div class="row" style="margin-top:2rem">
+          <a class="btn btn--ink" href="monroe.html" data-fr="Voir le canapé" data-en="View the sofa"></a>
+          <a class="btn btn--line" href="monroe.html#fit" data-fr="Est-ce que ça rentre ?" data-en="Will it fit?"></a>
         </div>
       </div>
       <div class="feature__media">
         <img src="src/img/monroe-loveseat.jpg" width="1184" height="888" loading="lazy"
-             alt="Causeuse Monroe dans un salon d’appartement">
+             alt="Causeuse Monroe dans un salon d’appartement montréalais">
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================================================== mattress -->
-<section class="section band--ink">
-  <div class="wrap">
-    <div class="chapter">
-      <p class="chapter__n" style="color:var(--brass-lite)">02</p>
-      <div class="chapter__t">
-        <h2 data-fr="Treize matelas. Pas quarante-huit."
-            data-en="Thirteen mattresses. Not forty-eight."></h2>
-        <p data-fr="Un modèle, quatre formats, un prix par format. Vous choisissez une fermeté — pas entre trois annonces qui montrent la même photo."
-           data-en="One model, four sizes, one price per size. You pick a firmness — not between three listings showing the same photograph."></p>
-      </div>
-    </div>
-
-    <div class="strip" id="strip"></div>
-
-    <div style="margin-top:2.5rem">
-      <a class="btn btn--light" href="matelas.html"
-         data-fr="Comparer les 13" data-en="Compare all 13"></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================== delivery -->
+<!-- ======================================================= pinned mattress -->
 <section class="section">
   <div class="wrap">
-    <div class="chapter">
-      <p class="chapter__n">03</p>
-      <div class="chapter__t">
-        <h2 data-fr="Dites-nous votre code postal.<br>On vous dit quel jour."
-            data-en="Give us your postal code.<br>We’ll give you the day."></h2>
-      </div>
+    <div class="shead">
+      <h2 data-fr="Treize matelas.<br>Pas quarante-huit." data-en="Thirteen mattresses.<br>Not forty-eight."></h2>
+      <p data-fr="Un modèle, quatre formats, un prix par format. Vous choisissez une fermeté, pas entre trois annonces qui montrent la même photo."
+         data-en="One model, four sizes, one price per size. You choose a firmness, not between three listings showing the same photograph."></p>
     </div>
 
-    <div class="grid g-2" style="gap:clamp(2rem,5vw,5rem);align-items:start">
-      <div class="reveal">
-        <p class="lead"
-           data-fr="On livre nous-mêmes. Pas de fenêtre de huit heures, pas de sous-traitant qui laisse le divan sur le trottoir, et si le sommier ne passe pas dans l’escalier tournant, on vous propose le modèle divisé avant la livraison — pas pendant."
-           data-en="We deliver ourselves. No eight-hour window, no contractor leaving the sofa on the sidewalk, and if the box spring won’t make the turn in your staircase, we offer you the split one before delivery day — not during."></p>
+    <div class="pin">
+      <div class="pin__media">
+        <div class="media"><img src="src/img/room-matelas.jpg" alt="Lit fait avec literie blanche" loading="lazy" width="1024" height="1280"></div>
+      </div>
+
+      <div class="pin__steps">
+        <div class="pin__step">
+          <span class="num">01</span>
+          <h3 data-fr="La fermeté d’abord" data-en="Firmness first"></h3>
+          <p data-fr="Cinq fermetés, du moelleux à l’extra-ferme. C’est la seule question qui change vraiment vos nuits ; le reste est du format et du budget."
+             data-en="Five firmnesses, plush through extra-firm. It is the only question that actually changes your nights; the rest is size and budget."></p>
+        </div>
+        <div class="pin__step">
+          <span class="num">02</span>
+          <h3 data-fr="Le format ensuite" data-en="Then the size"></h3>
+          <p data-fr="Simple, double, queen, king. Le prix change sous vos yeux au lieu de vous renvoyer sur une autre fiche."
+             data-en="Twin, double, queen, king. The price changes in front of you instead of sending you to a different page."></p>
+        </div>
+        <div class="pin__step">
+          <span class="num">03</span>
+          <h3 data-fr="On reprend l’ancien" data-en="We take the old one"></h3>
+          <p data-fr="Le vieux matelas repart dans le camion le jour de la livraison, sans frais. Un matelas queen ne rentre pas dans une Corolla, et c’est souvent ce qui fait remettre l’achat à plus tard."
+             data-en="The old mattress leaves in the truck on delivery day, at no charge. A queen mattress does not fit in a Corolla, and that is often what makes people put the purchase off."></p>
+        </div>
+        <div class="pin__step" style="border-top:0;padding-top:0">
+          <a class="btn" href="matelas.html" data-fr="Comparer les 13" data-en="Compare all 13"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================= delivery -->
+<section class="section on-bone">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__text">
+        <h2 data-fr="Donnez-nous votre code postal. On vous donne le jour."
+            data-en="Give us your postal code. We give you the day."></h2>
+        <p style="margin-top:1.35rem"
+           data-fr="On livre nous-mêmes. Pas de fenêtre de huit heures, pas de sous-traitant qui laisse le divan sur le trottoir. Et si le sommier ne passe pas dans l’escalier tournant, on vous propose le modèle divisé avant la livraison, pas pendant."
+           data-en="We deliver ourselves. No eight-hour window, no contractor leaving the sofa on the sidewalk. And if the box spring will not make the turn in your staircase, we offer you the split one before delivery day, not during."></p>
         <div style="margin-top:2rem">
-          <a class="link" href="livraison.html"
-             data-fr="Tarifs, financement et garantie" data-en="Rates, financing and warranty"></a>
+          <a class="link" href="livraison.html" data-fr="Tarifs, financement et garantie" data-en="Rates, financing and warranty"></a>
         </div>
       </div>
 
-      <form class="delivery reveal" data-delivery style="margin-top:0">
+      <form class="delivery" data-delivery>
         <div class="delivery__head">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M3 8h11v8H3z"/><path d="M14 11h4l3 3v2h-7z"/>
@@ -217,7 +281,7 @@ js:    src/js/catalog.js, src/js/home.js
           <label class="sr-only" for="pc-home" data-fr="Code postal" data-en="Postal code">Code postal</label>
           <input id="pc-home" type="text" maxlength="7" autocomplete="postal-code"
                  data-fr-ph="H3L 2C2" data-en-ph="H3L 2C2">
-          <button class="btn" type="submit" data-fr="Vérifier" data-en="Check"></button>
+          <button class="btn btn--ink" type="submit" data-fr="Vérifier" data-en="Check"></button>
         </div>
         <p class="delivery__out" data-delivery-out></p>
         <p class="delivery__note"
@@ -228,35 +292,37 @@ js:    src/js/catalog.js, src/js/home.js
   </div>
 </section>
 
-<!-- ============================================================== showroom -->
+<!-- ============================================================= showroom -->
 <section class="section--tight">
   <div class="wrap">
-    <div class="showcase reveal">
-      <div class="media showcase__img">
-        <img src="src/img/showroom.jpg" width="1248" height="780" loading="lazy"
-             alt="Intérieur du magasin Meuble Divino à Ahuntsic">
+    <div class="split">
+      <div class="media media--43 js-reveal">
+        <img src="src/img/showroom.jpg" alt="Intérieur du magasin Meuble Divino à Ahuntsic"
+             loading="lazy" width="1248" height="780">
       </div>
-      <div class="showcase__card">
-        <span class="eyebrow" data-fr="Le magasin" data-en="The store"></span>
-        <h3 style="font-size:clamp(1.4rem,2.4vw,2rem)"
-            data-fr="Venez vous asseoir dessus." data-en="Come sit on it."></h3>
-        <ul class="speclist" style="margin-top:1.5rem">
+      <div class="split__text">
+        <h2 data-fr="Venez vous asseoir dessus." data-en="Come sit on it."></h2>
+        <p style="margin-top:1.2rem"
+           data-fr="Le magasin est sur Port-Royal, ouvert sept jours. Tout ce que vous voyez ici est sur le plancher : pas un catalogue, un entrepôt avec des lampes."
+           data-en="The store is on Port-Royal, open seven days. Everything here is on the floor: not a catalogue, a warehouse with lamps in it."></p>
+        <ul class="speclist" style="margin-top:1.75rem">
           <li><span class="k" data-fr="Adresse" data-en="Address"></span>
               <span class="v">465 rue de Port-Royal O.</span></li>
           <li><span class="k" data-fr="Téléphone" data-en="Phone"></span>
-              <span class="v"><a href="tel:+15142325293">514&nbsp;232-5293</a></span></li>
-          <li><span class="k" data-fr="Ouvert" data-en="Open"></span>
-              <span class="v" data-fr="7 jours sur 7" data-en="Seven days a week"></span></li>
+              <span class="v"><a href="tel:+15142325293">514 232-5293</a></span></li>
+          <li><span class="k" data-fr="Lun — Mer" data-en="Mon — Wed"></span><span class="v tnum">10:30 — 19:00</span></li>
+          <li><span class="k" data-fr="Jeu — Ven" data-en="Thu — Fri"></span><span class="v tnum">10:00 — 20:00</span></li>
+          <li><span class="k" data-fr="Sam — Dim" data-en="Sat — Sun"></span><span class="v tnum">10:00 — 18:00</span></li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- =============================================================== reviews -->
+<!-- ============================================================== reviews -->
 <section class="section">
   <div class="wrap wrap--text">
-    <figure class="quote reveal" style="max-width:none">
+    <figure class="quote js-reveal">
       <div class="stars" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3l-5-4.9 7-.9z"/></svg>
         <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3l-5-4.9 7-.9z"/></svg>
@@ -264,32 +330,29 @@ js:    src/js/catalog.js, src/js/home.js
         <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3l-5-4.9 7-.9z"/></svg>
         <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3l-5-4.9 7-.9z"/></svg>
       </div>
-      <blockquote
-        data-fr="C’est ici que vont vos vrais avis Google et Judge.me."
-        data-en="This is where your real Google and Judge.me reviews go."></blockquote>
+      <blockquote data-fr="C’est ici que vont vos vrais avis Google et Judge.me."
+                  data-en="This is where your real Google and Judge.me reviews go."></blockquote>
       <figcaption>
-        <p class="note" style="max-width:52ch;margin:1.5rem auto 0;text-align:left"
-           data-fr="<strong>Emplacement réservé — aucun avis inventé.</strong> Judge.me est déjà installé sur votre boutique et ne contient aucun avis. Une demande envoyée 14 jours après la livraison remplit cette section en quelques semaines, et les étoiles apparaissent ensuite dans Google."
-           data-en="<strong>Placeholder — no invented reviews.</strong> Judge.me is already installed on your store and holds none. A request sent 14 days after delivery fills this section within weeks, and the stars then show up in Google."></p>
+        <p class="note" style="max-width:56ch;margin:1.5rem auto 0;text-align:left"
+           data-fr="<b>Emplacement réservé, aucun avis inventé.</b> Judge.me est déjà installé sur votre boutique et ne contient aucun avis. Une demande envoyée 14 jours après la livraison remplit cette section en quelques semaines, et les étoiles apparaissent ensuite dans Google."
+           data-en="<b>Placeholder, no invented reviews.</b> Judge.me is already installed on your store and holds none. A request sent 14 days after delivery fills this section within weeks, and the stars then show up in Google."></p>
       </figcaption>
     </figure>
   </div>
 </section>
 
-<section class="section--tight band">
+<section class="section--tight on-down">
   <div class="wrap">
-    <div class="grid g-2" style="align-items:center;gap:clamp(1.5rem,4vw,4rem)">
-      <div>
-        <h2 style="font-size:var(--t-h3)"
-            data-fr="Les arrivages, avant tout le monde" data-en="New arrivals, before everyone else"></h2>
-        <p style="color:var(--muted);margin-top:.6rem;font-size:var(--t-small)"
+    <div class="split">
+      <div class="split__text">
+        <h3 data-fr="Les arrivages, avant tout le monde" data-en="New arrivals, before everyone else"></h3>
+        <p style="margin-top:.6rem;font-size:var(--t-small)"
            data-fr="Un courriel par mois. Les nouveautés et les liquidations, rien d’autre."
            data-en="One email a month. New arrivals and clearance, nothing else."></p>
       </div>
-      <form class="signup" style="margin-top:0;max-width:none" onsubmit="return false">
+      <form class="signup" onsubmit="return false">
         <label class="sr-only" for="nl" data-fr="Courriel" data-en="Email">Courriel</label>
-        <input id="nl" type="email" style="background:#fff;border-color:var(--hairline);color:var(--ink)"
-               data-fr-ph="votre@courriel.ca" data-en-ph="you@email.ca">
+        <input id="nl" type="email" data-fr-ph="votre@courriel.ca" data-en-ph="you@email.ca">
         <button class="btn" type="submit" data-fr="S’inscrire" data-en="Sign up"></button>
       </form>
     </div>

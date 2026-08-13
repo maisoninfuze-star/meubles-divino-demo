@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ensemble de chambre Ember Queen — 6 pièces | Meuble Divino</title>
 <meta name="description" content="L'ensemble de chambre Ember en format Queen : lit capitonné, commode, miroir, deux tables de nuit. Complétez avec le matelas et le sommier, livraison sur l'île de Montréal.">
-<meta name="theme-color" content="#14213a">
+<meta name="theme-color" content="#2b2118">
 <link rel="icon" href="src/img/favicon.svg" type="image/svg+xml">
 
 <meta property="og:title" content="Ensemble de chambre Ember Queen — 6 pièces | Meuble Divino">
@@ -17,70 +17,94 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="src/css/base.css">
+<link rel="stylesheet" href="src/css/chrome.css">
 <link rel="stylesheet" href="src/css/site.css">
 </head>
 <body class="">
 <a class="skip" href="#main" data-fr="Aller au contenu" data-en="Skip to content"></a>
 
-<div class="topbar">
-  <div class="wrap">
-    <p class="topbar__msg"
-       data-fr="Livraison gratuite à Montréal dès 249 $ &nbsp;·&nbsp; Financement disponible"
-       data-en="Free delivery in Montreal over $249 &nbsp;·&nbsp; Financing available"></p>
-    <div class="langs">
-      <button data-lang-btn="fr" type="button">FR</button>
-      <button data-lang-btn="en" type="button">EN</button>
-    </div>
-  </div>
-</div>
-
-<header class="header" data-header>
-  <div class="wrap">
-    <a class="brand" href="index.html">
-      <img src="src/img/logo.svg" alt="Meuble Divino" width="180" height="42">
+<!-- The live store has the standard three-zone commerce header: logo left, nav
+     centre, search/account/cart right. Keeping it was what made the first demo
+     read as the same site with better photographs. This is a wordmark, a
+     language pair, and one control that opens the whole viewport. -->
+<header class="topline" data-topline>
+  <div class="topline__in">
+    <a class="topline__brand" href="index.html" aria-label="Meuble Divino, accueil">
+      <svg viewBox="0 0 240 210" aria-hidden="true" focusable="false">
+        <path class="tb__panel" d="M14 30 L96 16 L96 168 L14 182 Z"/>
+        <g fill="none" stroke="currentColor" stroke-width="9"
+           stroke-linecap="round" stroke-linejoin="round">
+          <rect x="62" y="40" width="86" height="78" rx="16"/>
+          <rect x="34" y="74" width="32" height="51" rx="14"/>
+          <rect x="144" y="74" width="32" height="51" rx="14"/>
+          <rect x="28" y="118" width="154" height="26" rx="9"/>
+          <path d="M47 144 l-12 31"/><path d="M163 144 l12 31"/>
+        </g>
+      </svg>
+      <span>Meuble<br>Divino</span>
     </a>
 
-    <nav class="nav" aria-label="Principal">
-      <a href="matelas.html" data-nav="matelas" data-fr="Matelas" data-en="Mattresses"></a>
-      <a href="chambre.html" data-nav="chambre" aria-current="page" data-fr="Chambre" data-en="Bedroom"></a>
-      <a href="monroe.html" data-nav="salon" data-fr="Salon" data-en="Living"></a>
-      <a href="index.html#manger" data-nav="manger" data-fr="Salle à manger" data-en="Dining"></a>
-      <a href="livraison.html" data-nav="livraison" data-fr="Livraison" data-en="Delivery"></a>
-    </nav>
-
-    <div class="actions">
-      <button class="icon-btn" type="button"
-              data-fr-label="Rechercher" data-en-label="Search">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      </button>
-      <button class="icon-btn" type="button"
-              data-fr-label="Mon compte" data-en-label="My account">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-      </button>
-      <button class="icon-btn" type="button"
-              data-fr-label="Panier" data-en-label="Bag">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
-        <span class="dot" data-cart-count hidden>0</span>
-      </button>
-      <button class="icon-btn burger" type="button" data-burger aria-expanded="false"
-              data-fr-label="Menu" data-en-label="Menu">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <div class="topline__right">
+      <div class="langs" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="topline__call" href="tel:+15142325293">
+        <span data-fr="514 232-5293" data-en="514 232-5293"></span>
+      </a>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="sitemenu">
+        <span class="menu-btn__bars" aria-hidden="true"><i></i><i></i></span>
+        <span class="menu-btn__word" data-fr="Menu" data-en="Menu"></span>
       </button>
     </div>
   </div>
 </header>
 
-<div class="drawer" data-drawer>
-  <div class="drawer__panel">
-    <a href="matelas.html" data-fr="Matelas" data-en="Mattresses"></a>
-    <a href="chambre.html" data-fr="Chambre" data-en="Bedroom"></a>
-    <a href="monroe.html" data-fr="Salon" data-en="Living"></a>
-    <a href="index.html#manger" data-fr="Salle à manger" data-en="Dining"></a>
-    <a href="livraison.html" data-fr="Livraison et financement" data-en="Delivery &amp; financing"></a>
-    <a href="index.html#visite" data-fr="Nous visiter" data-en="Visit us"></a>
+<!-- Full-viewport menu. The image panel previews whatever row is hovered, which
+     is the point: on a furniture site the navigation should show furniture. -->
+<div class="sitemenu" id="sitemenu" data-menu hidden>
+  <div class="sitemenu__panel">
+    <div class="sitemenu__head">
+      <span class="sitemenu__eyebrow" data-fr="Meuble Divino — Ahuntsic" data-en="Meuble Divino — Ahuntsic"></span>
+      <button class="menu-btn menu-btn--close" type="button" data-menu-close>
+        <span class="menu-btn__word" data-fr="Fermer" data-en="Close"></span>
+        <span class="menu-btn__x" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <nav class="sitemenu__nav" aria-label="Principal">
+      <ul>
+        <li><a href="matelas.html"   data-img="src/img/room-matelas.jpg"><span data-fr="Matelas" data-en="Mattresses"></span><em class="tnum" data-fr="13" data-en="13"></em></a></li>
+        <li><a href="chambre.html"   data-img="src/img/ember-room.jpg"><span data-fr="Chambre" data-en="Bedroom"></span><em class="tnum">31</em></a></li>
+        <li><a href="monroe.html"    data-img="src/img/monroe-room.jpg"><span data-fr="Salon" data-en="Living room"></span><em class="tnum">34</em></a></li>
+        <li><a href="index.html#salle-a-manger" data-img="src/img/room-manger.jpg"><span data-fr="Salle à manger" data-en="Dining"></span><em class="tnum">34</em></a></li>
+        <li><a href="livraison.html" data-img="src/img/livraison.jpg"><span data-fr="Livraison &amp; financement" data-en="Delivery &amp; financing"></span></a></li>
+      </ul>
+    </nav>
+
+    <div class="sitemenu__foot">
+      <div>
+        <p class="sitemenu__k" data-fr="Le magasin" data-en="The store"></p>
+        <p>465 rue de Port-Royal O.<br>Montréal, QC H3L 2C2</p>
+      </div>
+      <div>
+        <p class="sitemenu__k" data-fr="Ouvert" data-en="Open"></p>
+        <p data-fr="Lun–Mer 10h30–19h<br>Jeu–Ven 10h–20h · Sam–Dim 10h–18h"
+           data-en="Mon–Wed 10:30–7<br>Thu–Fri 10–8 · Sat–Sun 10–6"></p>
+      </div>
+      <div>
+        <p class="sitemenu__k" data-fr="Nous joindre" data-en="Contact"></p>
+        <p><a class="link" href="tel:+15142325293">514 232-5293</a><br>
+           <a class="link" href="mailto:meubledivino@gmail.com">meubledivino@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sitemenu__view" aria-hidden="true">
+    <img data-menu-img src="src/img/room-matelas.jpg" alt="">
   </div>
 </div>
 
@@ -160,10 +184,9 @@
 </section>
 
 <!-- ------------------------------------------------------- room builder -->
-<section class="section band">
+<section class="section on-bone">
   <div class="wrap">
     <div class="shead">
-      <span class="eyebrow" data-fr="Compléter la chambre" data-en="Complete the room"></span>
       <h2 data-fr="Une chambre, une livraison" data-en="One bedroom, one delivery"></h2>
       <p class="lead" style="margin-top:1rem"
          data-fr="Cochez ce qu’il vous faut. Le total et le paiement mensuel suivent."
@@ -212,7 +235,6 @@
          alt="Détail d’une table de nuit en noyer avec poignée en laiton">
   </div>
   <div class="split__text">
-    <span class="eyebrow" data-fr="Le détail" data-en="The detail"></span>
     <h2 data-fr="Six pièces, un seul fini" data-en="Six pieces, one finish"></h2>
     <p class="lead" style="margin-top:1.25rem"
        data-fr="C’est l’intérêt d’acheter la chambre d’un coup plutôt que pièce par pièce sur trois sites : les bois s’accordent, les poignées s’accordent, et rien n’arrive avec six semaines de retard sur le reste."
@@ -221,12 +243,12 @@
 </section>
 </main>
 
-<footer class="footer">
+<footer class="foot">
   <div class="wrap">
-    <div class="footer__grid">
+    <div class="foot__top">
       <div>
-        <img class="footer__logo" src="src/img/logo.svg" alt="Meuble Divino" width="180" height="46">
-        <p class="footer__blurb"
+        <p class="foot__word" data-fr="Meuble<br><em>Divino</em>" data-en="Meuble<br><em>Divino</em>"></p>
+        <p class="foot__blurb" style="margin-top:1.25rem;font-size:var(--t-small);color:var(--bone-dim);max-width:34ch"
            data-fr="Meubles et matelas à Montréal depuis notre magasin d’Ahuntsic. On garde les prix bas, on livre nous-mêmes, et on répond au téléphone."
            data-en="Furniture and mattresses in Montreal, from our shop in Ahuntsic. We keep prices low, we deliver ourselves, and we answer the phone."></p>
       </div>
@@ -237,7 +259,7 @@
           <li><a href="matelas.html" data-fr="Matelas" data-en="Mattresses"></a></li>
           <li><a href="chambre.html" data-fr="Ensembles de chambre" data-en="Bedroom sets"></a></li>
           <li><a href="monroe.html" data-fr="Canapés et sectionnels" data-en="Sofas &amp; sectionals"></a></li>
-          <li><a href="index.html#manger" data-fr="Salle à manger" data-en="Dining"></a></li>
+          <li><a href="index.html#salle-a-manger" data-fr="Salle à manger" data-en="Dining"></a></li>
           <li><a href="index.html#rooms" data-fr="Meubles TV" data-en="TV stands"></a></li>
         </ul>
       </div>
@@ -264,7 +286,7 @@
       </div>
     </div>
 
-    <div class="footer__legal">
+    <div class="foot__legal">
       <span data-fr="© 2026 Meuble Divino. Maquette de démonstration."
             data-en="© 2026 Meuble Divino. Demonstration mock-up."></span>
       <span data-fr="Montréal, Québec" data-en="Montreal, Quebec"></span>
@@ -273,6 +295,7 @@
 </footer>
 
 
+<script src="src/js/chrome.js" defer></script>
 <script src="src/js/intro.js"></script>
 <script src="src/js/app.js"></script>
   <script src="src/js/catalog.js"></script>

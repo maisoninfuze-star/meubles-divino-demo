@@ -65,7 +65,7 @@
       var save = s.compare_at && s.compare_at > s.price
         ? '<s>' + window.Divino.money(s.compare_at) + '</s>' : '';
       return '' +
-        '<a class="card reveal" id="' + m.slug + '" href="#' + m.slug + '">' +
+        '<a class="card js-reveal" id="' + m.slug + '" href="#' + m.slug + '">' +
           '<div class="media media--43 media--zoom">' +
             '<img src="' + m.img + '" width="1184" height="888" loading="lazy" alt="' +
               name(m) + '">' +

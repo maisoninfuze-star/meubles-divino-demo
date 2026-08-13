@@ -247,18 +247,32 @@
     vids.forEach(function (v) { io.observe(v); });
   }
 
-  /* ----------------------------------------------------------------- reveal */
+  /* -----------------------------------------------------------------  reveal
+     The hidden state is opt-in: `.js-reveal` is only invisible while
+     <html> carries `reveal-armed`, and this function is what puts it there.
+     So the visible page is the default, and script only ever takes visibility
+     away when it has an observer ready to give it back.
+
+     That matters because a transition-gated reveal is the classic way to ship
+     a blank section: transitions do not run in background tabs or headless
+     renderers, and IntersectionObserver never fires for content the renderer
+     decides is off screen. Both cases now fail open, and a timer disarms the
+     whole mechanism if anything else goes wrong. */
   function reveal() {
-    var els = document.querySelectorAll('.reveal');
+    var els = document.querySelectorAll('.js-reveal');
     if (!els.length) return;
-    // ?noreveal shows everything at once — for headless screenshots, which
-    // would otherwise photograph a page still at opacity 0.
+
+    var root = document.documentElement;
+    var disarm = function () { root.classList.remove('reveal-armed'); };
+
     if (!('IntersectionObserver' in window) ||
         location.search.indexOf('noreveal') > -1 ||
         matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      els.forEach(function (e) { e.classList.add('is-in'); });
-      return;
+      return;                       // never armed: everything stays visible
     }
+
+    root.classList.add('reveal-armed');
+
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
@@ -270,6 +284,11 @@
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     els.forEach(function (e) { io.observe(e); });
+
+    // Failsafe: whatever has not been revealed within four seconds is shown
+    // unconditionally. A visitor never sees an empty section because an
+    // observer did not fire.
+    setTimeout(disarm, 4000);
   }
 
   /* -------------------------------------------------------------- delivery UI
@@ -310,7 +329,7 @@
     // Stagger index for anything in a grid, set once so reveal() can read it.
     document.querySelectorAll('[data-stagger]').forEach(function (g) {
       Array.prototype.forEach.call(g.children, function (c, i) {
-        var r = c.classList.contains('reveal') ? c : c.querySelector('.reveal');
+        var r = c.classList.contains('js-reveal') ? c : c.querySelector('.js-reveal');
         if (r) r.dataset.revealIndex = Math.min(i, 6);
       });
     });

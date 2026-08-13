@@ -71,3 +71,54 @@
   strip();
   prices();
 })();
+
+/* ==========================================================================
+   Room index — the photograph tracks the pointer
+   --------------------------------------------------------------------------
+   Position is written in a rAF loop and eased toward the cursor rather than
+   snapped to it, so the image trails slightly instead of jittering on every
+   mousemove event. Nothing runs until a row is actually hovered.
+   ========================================================================== */
+(function () {
+  'use strict';
+  var index = document.querySelector('[data-index]');
+  if (!index) return;
+  if (matchMedia('(hover: none)').matches) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var peek = index.querySelector('[data-peek]');
+  var img = peek && peek.querySelector('img');
+  if (!peek || !img) return;
+
+  var tx = 0, ty = 0, x = 0, y = 0, raf = null, on = false;
+
+  function loop() {
+    x += (tx - x) * 0.14;
+    y += (ty - y) * 0.14;
+    peek.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) scale(' + (on ? 1 : 0.94) + ')';
+    // Keep animating a moment after leaving so the exit eases out too.
+    if (on || Math.abs(tx - x) > 0.4 || Math.abs(ty - y) > 0.4) raf = requestAnimationFrame(loop);
+    else { raf = null; }
+  }
+  function start() { if (!raf) raf = requestAnimationFrame(loop); }
+
+  index.addEventListener('pointermove', function (e) {
+    tx = e.clientX; ty = e.clientY; start();
+  });
+
+  index.querySelectorAll('[data-peek-src]').forEach(function (a) {
+    a.addEventListener('pointerenter', function () {
+      var src = a.getAttribute('data-peek-src');
+      if (img.getAttribute('src') !== src) img.src = src;
+      on = true; peek.classList.add('is-on'); start();
+    });
+  });
+  index.addEventListener('pointerleave', function () {
+    on = false; peek.classList.remove('is-on'); start();
+  });
+
+  // Preload so the first hover is not an empty frame.
+  index.querySelectorAll('[data-peek-src]').forEach(function (a) {
+    var i = new Image(); i.src = a.getAttribute('data-peek-src');
+  });
+})();
